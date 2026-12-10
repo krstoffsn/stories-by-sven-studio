@@ -1,0 +1,11 @@
+[
+ {"name": "creak", "query": "wood creak", "kind": "oneshot", "min": 0.3, "max": 8, "keep": 1.4, "avoid": ["door", "voice", "mouth"]},
+ {"name": "cutlery_clink", "query": "cutlery plate clink", "kind": "oneshot", "min": 0.1, "max": 6, "keep": 0.8},
+ {"name": "chewing", "query": "eating chewing crunch", "kind": "oneshot", "min": 0.3, "max": 10, "keep": 1.5, "avoid": ["asmr", "voice"]},
+ {"name": "ice_crack", "query": "ice crack", "kind": "oneshot", "min": 0.2, "max": 8, "keep": 1.2, "avoid": ["lake", "glacier"]},
+ {"name": "rice_spill", "query": "rice pouring", "kind": "oneshot", "min": 0.5, "max": 10, "keep": 1.6},
+ {"name": "crowd_gasp", "query": "crowd gasp", "kind": "oneshot", "min": 0.3, "max": 8, "keep": 1.5, "avoid": ["cheer", "scream"]},
+ {"name": "rooster", "query": "rooster crow", "kind": "oneshot", "min": 0.8, "max": 10, "keep": 2.5, "avoid": ["imitation", "voice", "human"]},
+ {"name": "armor_clank", "query": "armor clank metal", "kind": "oneshot", "min": 0.2, "max": 6, "keep": 1.0, "avoid": ["sword"]},
+ {"name": "crickets", "query": "crickets night", "kind": "loop", "min": 15, "max": 240}
+]

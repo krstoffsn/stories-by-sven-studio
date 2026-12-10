@@ -1,0 +1,1542 @@
+[
+ {
+  "n": 1,
+  "id": "01_L1_c01",
+  "t": 0,
+  "dur": 0.87,
+  "line": "In this town, your",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 51 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_L1_c02",
+  "t": 0.87,
+  "dur": 1,
+  "line": "hair turns white when",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, pull-back x1.3, rising"
+ },
+ {
+  "n": 3,
+  "id": "03_L1_c20",
+  "t": 1.87,
+  "dur": 1,
+  "line": "you break a promise.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 39 %"
+ },
+ {
+  "n": 4,
+  "id": "04_L2_sq-hair",
+  "t": 2.87,
+  "dur": 1.33,
+  "line": "You see, every broken promise",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 5,
+  "id": "05_L2_c19",
+  "t": 4.2,
+  "dur": 1.73,
+  "line": "turns one strand white, right",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 6,
+  "id": "06_L2_c11",
+  "t": 5.93,
+  "dur": 1.8,
+  "line": "there, while everybody watches.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_L3_sq-pair",
+  "t": 7.73,
+  "dur": 0.97,
+  "line": "Dye doesn't work here.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 50 %"
+ },
+ {
+  "n": 8,
+  "id": "08_L3_c20",
+  "t": 8.7,
+  "dur": 1.33,
+  "line": "It washes out before lunch.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 38 %"
+ },
+ {
+  "n": 9,
+  "id": "09_L4_c04",
+  "t": 10.03,
+  "dur": 0.73,
+  "line": "So we don't need",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 10,
+  "id": "10_L4_aber-cu",
+  "t": 10.77,
+  "dur": 1.87,
+  "line": "locks, or contracts, or receipts.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 11,
+  "id": "11_L5_sq-pair",
+  "t": 12.63,
+  "dur": 0.43,
+  "line": "You just look",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 48 %"
+ },
+ {
+  "n": 12,
+  "id": "12_L5_sq-pair",
+  "t": 13.07,
+  "dur": 0.97,
+  "line": "at someone's hair.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, pull-back x1.3"
+ },
+ {
+  "n": 13,
+  "id": "13_L6_c04",
+  "t": 14.03,
+  "dur": 1.23,
+  "line": "Mr. Abernathy at the bank lends",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 14,
+  "id": "14_L6_aber-cu",
+  "t": 15.27,
+  "dur": 0.67,
+  "line": "money to anyone",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "15_L6_aber-cu",
+  "t": 15.93,
+  "dur": 0.97,
+  "line": "with dark hair.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, whip-in, push-in 50 %"
+ },
+ {
+  "n": 16,
+  "id": "16_L7_c05",
+  "t": 16.9,
+  "dur": 0.83,
+  "line": "Mrs. Penrose sells",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 39 %"
+ },
+ {
+  "n": 17,
+  "id": "17_L7_c05",
+  "t": 17.73,
+  "dur": 1.1,
+  "line": "bread on a handshake.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_L8_c06",
+  "t": 18.83,
+  "dur": 0.73,
+  "line": "Kids check each other's",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 19,
+  "id": "19_L8_card-top",
+  "t": 19.57,
+  "dur": 1.3,
+  "line": "hair before trading cards.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 46 %"
+ },
+ {
+  "n": 20,
+  "id": "20_L9_c07",
+  "t": 20.87,
+  "dur": 0.47,
+  "line": "We even pick",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 21,
+  "id": "21_L9_c07",
+  "t": 21.33,
+  "dur": 1.03,
+  "line": "our mayor by hair.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 22,
+  "id": "22_L10_mayor-cu",
+  "t": 22.37,
+  "dur": 0.7,
+  "line": "Mayor Tuttle's is",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 23,
+  "id": "23_L10_mayor-cu",
+  "t": 23.07,
+  "dur": 1.07,
+  "line": "black as a crow.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, whip-in, push-in 50 %"
+ },
+ {
+  "n": 24,
+  "id": "24_L11_c08",
+  "t": 24.13,
+  "dur": 1.03,
+  "line": "And the white-haired people?",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "wide, push-in 39 %"
+ },
+ {
+  "n": 25,
+  "id": "25_L12_ash-wide",
+  "t": 25.17,
+  "dur": 0.87,
+  "line": "They live down on Ash",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "wide, pull-back x1.3"
+ },
+ {
+  "n": 26,
+  "id": "26_L12_ash-cu",
+  "t": 26.03,
+  "dur": 1.33,
+  "line": "Lane, by the fishing nets.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 27,
+  "id": "27_L13_ash-pair",
+  "t": 27.37,
+  "dur": 1.07,
+  "line": "Nobody shakes their hands.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, whip-in, push-in 48 %"
+ },
+ {
+  "n": 28,
+  "id": "28_L14_c09",
+  "t": 28.43,
+  "dur": 1.63,
+  "line": "Gran says before the rule,",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 29,
+  "id": "29_L14_bake-low",
+  "t": 30.07,
+  "dur": 1.37,
+  "line": "this island had a courthouse.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 34 %"
+ },
+ {
+  "n": 30,
+  "id": "30_L15_c05",
+  "t": 31.43,
+  "dur": 1.13,
+  "line": "Now it's a bakery.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 53 %, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_L16_c19",
+  "t": 32.57,
+  "dur": 1.77,
+  "line": "Everybody here loves the rule.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in"
+ },
+ {
+  "n": 32,
+  "id": "32_L17_c10",
+  "t": 34.33,
+  "dur": 1.13,
+  "line": "Every morning, Mom makes me",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 36 %"
+ },
+ {
+  "n": 33,
+  "id": "33_L17_mom-cu",
+  "t": 35.47,
+  "dur": 0.87,
+  "line": "say it at the door.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 34,
+  "id": "34_L18_c11",
+  "t": 36.33,
+  "dur": 0.93,
+  "line": "\"I promise I'll be home",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 35,
+  "id": "35_L18_c16",
+  "t": 37.27,
+  "dur": 1.43,
+  "line": "before the lighthouse comes on.\"",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, whip-in, push-in 42 %"
+ },
+ {
+  "n": 36,
+  "id": "36_L19_c17",
+  "t": 38.7,
+  "dur": 1.47,
+  "line": "I've never once been late.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 37,
+  "id": "37_L20_kid-top",
+  "t": 40.17,
+  "dur": 0.77,
+  "line": "My hair is dark",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 38,
+  "id": "38_L20_c11",
+  "t": 40.93,
+  "dur": 1.9,
+  "line": "brown. Not one white strand.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 39,
+  "id": "39_L21_fence",
+  "t": 42.83,
+  "dur": 0.8,
+  "line": "But I've noticed",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 36 %"
+ },
+ {
+  "n": 40,
+  "id": "40_L21_fence",
+  "t": 43.63,
+  "dur": 1.5,
+  "line": "something nobody else has.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 41,
+  "id": "41_L22_c09",
+  "t": 45.13,
+  "dur": 0.8,
+  "line": "Gran's hair is",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 42,
+  "id": "42_L22_c09",
+  "t": 45.93,
+  "dur": 0.97,
+  "line": "white as salt.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, pull-back x1.3"
+ },
+ {
+  "n": 43,
+  "id": "43_L23_ash-wide",
+  "t": 46.9,
+  "dur": 1.23,
+  "line": "And Gran has never broken",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "wide, whip-in"
+ },
+ {
+  "n": 44,
+  "id": "44_L23_c09",
+  "t": 48.13,
+  "dur": 1.27,
+  "line": "a promise in her life.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 45,
+  "id": "45_L24_stairs",
+  "t": 49.4,
+  "dur": 1.57,
+  "line": "Not once. I've watched.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 46,
+  "id": "46_L25_gran-2",
+  "t": 50.97,
+  "dur": 0.97,
+  "line": "When I ask her about it,",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 36 %"
+ },
+ {
+  "n": 47,
+  "id": "47_L25_gran-2",
+  "t": 51.93,
+  "dur": 0.3,
+  "line": "she just",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, whip-in, push-in 50 %"
+ },
+ {
+  "n": 48,
+  "id": "48_L25_gran-2",
+  "t": 52.23,
+  "dur": 0.87,
+  "line": "pats my head.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 49,
+  "id": "49_L26_c09",
+  "t": 53.1,
+  "dur": 0.87,
+  "line": "\"A promise has two",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 50,
+  "id": "50_L26_c11",
+  "t": 53.97,
+  "dur": 1.63,
+  "line": "ends, sweetheart. Always check both.\"",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 51,
+  "id": "51_L27_c12",
+  "t": 55.6,
+  "dur": 1.57,
+  "line": "Then one day, a",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 38 %"
+ },
+ {
+  "n": 52,
+  "id": "52_L27_c13",
+  "t": 57.17,
+  "dur": 0.8,
+  "line": "ferry brings a man",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 41 %"
+ },
+ {
+  "n": 53,
+  "id": "53_L27_sable-low",
+  "t": 57.97,
+  "dur": 1.4,
+  "line": "in a tall purple hat.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, shake"
+ },
+ {
+  "n": 54,
+  "id": "54_L28_c15",
+  "t": 59.37,
+  "dur": 0.9,
+  "line": "Mister Sable.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 55,
+  "id": "55_L29_sable-hair",
+  "t": 60.27,
+  "dur": 0.7,
+  "line": "His hair is the",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 44 %"
+ },
+ {
+  "n": 56,
+  "id": "56_L29_c14",
+  "t": 60.97,
+  "dur": 1.93,
+  "line": "blackest anyone has ever seen.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 57,
+  "id": "57_L30_mayor-cu",
+  "t": 62.9,
+  "dur": 1.07,
+  "line": "Blacker than the mayor's.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 58,
+  "id": "58_L31_stairs",
+  "t": 63.97,
+  "dur": 0.9,
+  "line": "The whole town runs",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 59,
+  "id": "59_L31_c14",
+  "t": 64.87,
+  "dur": 0.97,
+  "line": "down to the pier.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 60,
+  "id": "60_L32_c15",
+  "t": 65.83,
+  "dur": 1.07,
+  "line": "Mister Sable makes promises",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 61,
+  "id": "61_L32_c14",
+  "t": 66.9,
+  "dur": 1.63,
+  "line": "the way other people breathe.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 62,
+  "id": "62_L33_roof",
+  "t": 68.53,
+  "dur": 0.67,
+  "line": "\"I promise new",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 44 %"
+ },
+ {
+  "n": 63,
+  "id": "63_L33_roof",
+  "t": 69.2,
+  "dur": 1.1,
+  "line": "roofs by Friday.\"",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 45 %"
+ },
+ {
+  "n": 64,
+  "id": "64_L34_c21",
+  "t": 70.3,
+  "dur": 0.6,
+  "line": "\"I promise a",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 46 %"
+ },
+ {
+  "n": 65,
+  "id": "65_L34_c21",
+  "t": 70.9,
+  "dur": 1.33,
+  "line": "boat for every family.\"",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 66,
+  "id": "66_L35_mainland",
+  "t": 72.23,
+  "dur": 0.67,
+  "line": "\"I promise a",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 38 %"
+ },
+ {
+  "n": 67,
+  "id": "67_L35_mainland",
+  "t": 72.9,
+  "dur": 1.2,
+  "line": "bridge to the mainland.\"",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, whip-in, pull-back x1.3"
+ },
+ {
+  "n": 68,
+  "id": "68_L36_c14",
+  "t": 74.1,
+  "dur": 2.1,
+  "line": "Everyone cheers. Everyone signs.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 54 %, shake"
+ },
+ {
+  "n": 69,
+  "id": "69_L37_c14",
+  "t": 76.2,
+  "dur": 1.33,
+  "line": "Nobody reads a word.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 70,
+  "id": "70_L37_sable-hair",
+  "t": 77.53,
+  "dur": 1.17,
+  "line": "Just look at his hair.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 71,
+  "id": "71_L38_roof",
+  "t": 78.7,
+  "dur": 1.63,
+  "line": "Friday comes. No roofs.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 47 %"
+ },
+ {
+  "n": 72,
+  "id": "72_L39_c05",
+  "t": 80.33,
+  "dur": 1.4,
+  "line": "Saturday, Mrs. Penrose wakes",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 53 %, shake"
+ },
+ {
+  "n": 73,
+  "id": "73_L39_pen-hair",
+  "t": 81.73,
+  "dur": 1.23,
+  "line": "up with a white streak.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 74,
+  "id": "74_L40_c04",
+  "t": 82.97,
+  "dur": 1.17,
+  "line": "Sunday, the banker.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 54 %, shake"
+ },
+ {
+  "n": 75,
+  "id": "75_L41_c03",
+  "t": 84.13,
+  "dur": 1.13,
+  "line": "Monday, half the town.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, pull-back x1.4, rising"
+ },
+ {
+  "n": 76,
+  "id": "76_L42_c19",
+  "t": 85.27,
+  "dur": 0.97,
+  "line": "People start pointing",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 39 %"
+ },
+ {
+  "n": 77,
+  "id": "77_L42_c19",
+  "t": 86.23,
+  "dur": 0.8,
+  "line": "at each other.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 35 %"
+ },
+ {
+  "n": 78,
+  "id": "78_L43_c19",
+  "t": 87.03,
+  "dur": 2.03,
+  "line": "Liar. Liar. Liar.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 41 %"
+ },
+ {
+  "n": 79,
+  "id": "79_L44_stairs",
+  "t": 89.07,
+  "dur": 1,
+  "line": "They move whole families",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 80,
+  "id": "80_L44_ash-wide",
+  "t": 90.07,
+  "dur": 1.03,
+  "line": "down to Ash Lane.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "wide, pull-back x1.3"
+ },
+ {
+  "n": 81,
+  "id": "81_L45_mayor-cu",
+  "t": 91.1,
+  "dur": 0.8,
+  "line": "Even Mayor Tuttle",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 82,
+  "id": "82_L45_mayor-cu",
+  "t": 91.9,
+  "dur": 1.23,
+  "line": "goes white overnight.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, pull-back x1.3"
+ },
+ {
+  "n": 83,
+  "id": "83_L46_sable-low",
+  "t": 93.13,
+  "dur": 0.93,
+  "line": "And Mister Sable?",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 21 %"
+ },
+ {
+  "n": 84,
+  "id": "84_L47_sable-hair",
+  "t": 94.07,
+  "dur": 2.07,
+  "line": "Still black. Every single hair.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 85,
+  "id": "85_L48_c07",
+  "t": 96.13,
+  "dur": 1.43,
+  "line": "He says, \"Don't worry. I",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 86,
+  "id": "86_L48_c19",
+  "t": 97.57,
+  "dur": 1.5,
+  "line": "promise to find who's lying.\"",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 87,
+  "id": "87_L49_c19",
+  "t": 99.07,
+  "dur": 1.1,
+  "line": "They cheer him again.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 51 %, shake"
+ },
+ {
+  "n": 88,
+  "id": "88_L50_c07",
+  "t": 100.17,
+  "dur": 0.43,
+  "line": "They make him",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 39 %"
+ },
+ {
+  "n": 89,
+  "id": "89_L50_c07",
+  "t": 100.6,
+  "dur": 1.33,
+  "line": "mayor that afternoon.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 90,
+  "id": "90_L51_c11",
+  "t": 101.93,
+  "dur": 1.23,
+  "line": "Only I see it.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 91,
+  "id": "91_L52_roof",
+  "t": 103.17,
+  "dur": 0.67,
+  "line": "The roofs.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 47 %, shake"
+ },
+ {
+  "n": 92,
+  "id": "92_L52_c21",
+  "t": 103.83,
+  "dur": 0.63,
+  "line": "The boats.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 61 %, shake"
+ },
+ {
+  "n": 93,
+  "id": "93_L52_mainland",
+  "t": 104.47,
+  "dur": 0.77,
+  "line": "The bridge.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "very wide, push-in 53 %, shake"
+ },
+ {
+  "n": 94,
+  "id": "94_L53_pen-hair",
+  "t": 105.23,
+  "dur": 0.97,
+  "line": "Every promise he broke",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 95,
+  "id": "95_L53_c15",
+  "t": 106.2,
+  "dur": 1.63,
+  "line": "turned somebody else white.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 37 %"
+ },
+ {
+  "n": 96,
+  "id": "96_L54_c10",
+  "t": 107.83,
+  "dur": 0.9,
+  "line": "I tell Mom. I",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 36 %"
+ },
+ {
+  "n": 97,
+  "id": "97_L54_sq-pair",
+  "t": 108.73,
+  "dur": 0.87,
+  "line": "tell my teacher. I",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 98,
+  "id": "98_L54_c03",
+  "t": 109.6,
+  "dur": 1.23,
+  "line": "tell the whole square.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, pull-back x1.3, rising"
+ },
+ {
+  "n": 99,
+  "id": "99_L55_c19",
+  "t": 110.83,
+  "dur": 1.47,
+  "line": "Nobody listens to a kid.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 36 %"
+ },
+ {
+  "n": 100,
+  "id": "100_L56_c23",
+  "t": 112.3,
+  "dur": 1.57,
+  "line": "That evening is his swearing-in, at",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 39 %"
+ },
+ {
+  "n": 101,
+  "id": "101_L56_c15",
+  "t": 113.87,
+  "dur": 0.2,
+  "line": "the end",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 102,
+  "id": "102_L56_c15",
+  "t": 114.07,
+  "dur": 0.37,
+  "line": "of the pier.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 11 %"
+ },
+ {
+  "n": 103,
+  "id": "103_L57_c16",
+  "t": 114.43,
+  "dur": 0.87,
+  "line": "The lighthouse is",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, whip-in, push-in 30 %"
+ },
+ {
+  "n": 104,
+  "id": "104_L57_c16",
+  "t": 115.3,
+  "dur": 1,
+  "line": "about to come on.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 40 %"
+ },
+ {
+  "n": 105,
+  "id": "105_L58_c24",
+  "t": 116.3,
+  "dur": 0.9,
+  "line": "I should be home.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 106,
+  "id": "106_L59_pier-walk",
+  "t": 117.2,
+  "dur": 2.07,
+  "line": "Instead, I walk up to Mister Sable.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 107,
+  "id": "107_L60_pier-2",
+  "t": 119.27,
+  "dur": 0.3,
+  "line": "\"Can I hold",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 48 %"
+ },
+ {
+  "n": 108,
+  "id": "108_L60_pier-2",
+  "t": 119.57,
+  "dur": 0.77,
+  "line": "your hat, sir?",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, pull-back x1.3"
+ },
+ {
+  "n": 109,
+  "id": "109_L60_c15",
+  "t": 120.33,
+  "dur": 0.6,
+  "line": "I promise I'll",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 110,
+  "id": "110_L60_c15",
+  "t": 120.93,
+  "dur": 0.93,
+  "line": "give it right back.\"",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 111,
+  "id": "111_L61_hat",
+  "t": 121.87,
+  "dur": 0.9,
+  "line": "He smiles. He",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 43 %"
+ },
+ {
+  "n": 112,
+  "id": "112_L61_hat",
+  "t": 122.77,
+  "dur": 0.77,
+  "line": "hands it over.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 113,
+  "id": "113_L62_c16",
+  "t": 123.53,
+  "dur": 1.2,
+  "line": "The lighthouse comes on.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 51 %, rising, shake"
+ },
+ {
+  "n": 114,
+  "id": "114_L63_pier-2",
+  "t": 124.73,
+  "dur": 0.7,
+  "line": "And I drop his",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 36 %"
+ },
+ {
+  "n": 115,
+  "id": "115_L63_c22",
+  "t": 125.43,
+  "dur": 1.93,
+  "line": "hat into the sea. Splash.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 116,
+  "id": "116_L65_c14",
+  "t": 127.37,
+  "dur": 0.57,
+  "line": "Every head on",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 39 %"
+ },
+ {
+  "n": 117,
+  "id": "117_L65_c14",
+  "t": 127.93,
+  "dur": 1.1,
+  "line": "the pier turns.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, pull-back x1.4"
+ },
+ {
+  "n": 118,
+  "id": "118_L66_kid-top",
+  "t": 129.03,
+  "dur": 0.37,
+  "line": "My hair",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium"
+ },
+ {
+  "n": 119,
+  "id": "119_L66_kid-top",
+  "t": 129.4,
+  "dur": 1.1,
+  "line": "stays dark brown.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 54 %"
+ },
+ {
+  "n": 120,
+  "id": "120_L67_c15",
+  "t": 130.5,
+  "dur": 0.8,
+  "line": "And Mister Sable's",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 121,
+  "id": "121_L67_c15",
+  "t": 131.3,
+  "dur": 0.97,
+  "line": "hair goes white.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 122,
+  "id": "122_L68_sable-top",
+  "t": 132.27,
+  "dur": 2.03,
+  "line": "Root to tip. In one second.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 29 %"
+ },
+ {
+  "n": 123,
+  "id": "123_L69_c14",
+  "t": 134.3,
+  "dur": 1.3,
+  "line": "Nobody says a thing.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 124,
+  "id": "124_L70_gran-pier",
+  "t": 135.6,
+  "dur": 1.73,
+  "line": "Then Gran starts laughing.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 125,
+  "id": "125_L71_gran-pier",
+  "t": 137.33,
+  "dur": 1.4,
+  "line": "A promise has two ends.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 126,
+  "id": "126_L72_mayor-cu",
+  "t": 138.73,
+  "dur": 0.93,
+  "line": "Your hair doesn't turn white",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 127,
+  "id": "127_L72_pen-hair",
+  "t": 139.67,
+  "dur": 1.17,
+  "line": "when you break a promise.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 44 %"
+ },
+ {
+  "n": 128,
+  "id": "128_L73_c11",
+  "t": 140.83,
+  "dur": 0.8,
+  "line": "It turns white when",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 129,
+  "id": "129_L73_c15",
+  "t": 141.63,
+  "dur": 1.07,
+  "line": "someone breaks one to you.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 130,
+  "id": "130_L74_gran-pier",
+  "t": 142.7,
+  "dur": 1.03,
+  "line": "Gran's hair isn't",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 131,
+  "id": "131_L74_gran-pier",
+  "t": 143.73,
+  "dur": 1.17,
+  "line": "white because she lied.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, whip-in, push-in 35 %"
+ },
+ {
+  "n": 132,
+  "id": "132_L75_c08",
+  "t": 144.9,
+  "dur": 0.97,
+  "line": "It's every promise this",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "wide, pull-back x1.3"
+ },
+ {
+  "n": 133,
+  "id": "133_L75_ash-cu",
+  "t": 145.87,
+  "dur": 1.4,
+  "line": "island ever broke to her.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 134,
+  "id": "134_L76_ash-wide",
+  "t": 147.27,
+  "dur": 0.57,
+  "line": "Ash Lane was",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, push-in 39 %"
+ },
+ {
+  "n": 135,
+  "id": "135_L76_ash-wide",
+  "t": 147.83,
+  "dur": 1.13,
+  "line": "never full of liars.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 136,
+  "id": "136_L77_fence",
+  "t": 148.97,
+  "dur": 0.53,
+  "line": "It was full of",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, push-in 39 %"
+ },
+ {
+  "n": 137,
+  "id": "137_L77_ash-cu",
+  "t": 149.5,
+  "dur": 1.37,
+  "line": "people who believed us.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 138,
+  "id": "138_L78_c13",
+  "t": 150.87,
+  "dur": 0.9,
+  "line": "They walk Mister Sable",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 139,
+  "id": "139_L78_c12",
+  "t": 151.77,
+  "dur": 1.3,
+  "line": "onto the next ferry out.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, pull-back x1.3, rising"
+ },
+ {
+  "n": 140,
+  "id": "140_L79_stairs",
+  "t": 153.07,
+  "dur": 1.33,
+  "line": "Then I run home.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 141,
+  "id": "141_L80_c24",
+  "t": 154.4,
+  "dur": 0.57,
+  "line": "Mom is waiting",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 142,
+  "id": "142_L80_c24",
+  "t": 154.97,
+  "dur": 0.73,
+  "line": "at the door.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, pull-back x1.3"
+ },
+ {
+  "n": 143,
+  "id": "143_L81_c11",
+  "t": 155.7,
+  "dur": 1.13,
+  "line": "Ten minutes late.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 144,
+  "id": "144_L82_mom-cu",
+  "t": 156.83,
+  "dur": 0.63,
+  "line": "And there it is,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 145,
+  "id": "145_L82_mom-hair",
+  "t": 157.47,
+  "dur": 1.27,
+  "line": "in her dark hair.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 146,
+  "id": "146_L83_mom-hair",
+  "t": 158.73,
+  "dur": 2.03,
+  "line": "One white strand. Mine.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 147,
+  "id": "147_L84_c20",
+  "t": 160.77,
+  "dur": 0.8,
+  "line": "Now nobody checks",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 39 %"
+ },
+ {
+  "n": 148,
+  "id": "148_L84_c20",
+  "t": 161.57,
+  "dur": 1.07,
+  "line": "your own hair anymore.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 37 %"
+ },
+ {
+  "n": 149,
+  "id": "149_L85_sq-pair",
+  "t": 162.63,
+  "dur": 0.57,
+  "line": "They check the hair",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 150,
+  "id": "150_L85_c03",
+  "t": 163.2,
+  "dur": 1.07,
+  "line": "of the people around you.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, pull-back x1.3, rising"
+ },
+ {
+  "n": 151,
+  "id": "151_L86_c13",
+  "t": 164.27,
+  "dur": 0.73,
+  "line": "And this morning,",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, whip-in, push-in 27 %"
+ },
+ {
+  "n": 152,
+  "id": "152_L86_c13",
+  "t": 165,
+  "dur": 1.17,
+  "line": "another ferry docks.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "wide, push-in 40 %"
+ },
+ {
+  "n": 153,
+  "id": "153_L87_bald-low",
+  "t": 166.17,
+  "dur": 0.5,
+  "line": "The man who steps",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up"
+ },
+ {
+  "n": 154,
+  "id": "154_L87_bald-cu",
+  "t": 166.67,
+  "dur": 2.67,
+  "line": "off is completely bald.",
+  "look": "DAY_SUN",
+  "set": "nightField",
+  "camera": "close-up, push-in 8 %, shake"
+ }
+]

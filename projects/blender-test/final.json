@@ -1,0 +1,692 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+   {
+    "id": "01_walk",
+    "frames": 84,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb"
+    },
+    "look": "DAY_CINE",
+    "shadow": {
+     "focus": [
+      -16,
+      0,
+      -4
+     ],
+     "extent": 60
+    },
+    "motionBlur": "auto",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       -24,
+       1.5
+      ],
+      "yaw": 90,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -24,
+         1.5
+        ]
+       },
+       {
+        "f": 84,
+        "pos": [
+         -11,
+         1.5
+        ]
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 40,
+        "v": "happyArcs"
+       }
+      ],
+      "look": [
+       0.02,
+       0
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        4,
+        7.5,
+        15
+       ],
+       "target": [
+        -22,
+        2.8,
+        1.5
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 83,
+       "pos": [
+        -1,
+        5.2,
+        11
+       ],
+       "target": [
+        -11.5,
+        2.8,
+        1.5
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    }
+   },
+   {
+    "id": "02_talk",
+    "frames": 84,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb"
+    },
+    "look": "DAY_CINE",
+    "shadow": {
+     "focus": [
+      16,
+      0,
+      -2
+     ],
+     "extent": 24
+    },
+    "motionBlur": "auto",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       16,
+       0.5
+      ],
+      "yaw": 8,
+      "talk": [
+       [
+        4,
+        70
+       ]
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 30
+       },
+       {
+        "clip": "pointUp",
+        "at": 58
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       },
+       {
+        "f": 30,
+        "v": "bigHappy"
+       },
+       {
+        "f": 58,
+        "v": "hollowShock"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        17.6,
+        4.6,
+        14.0
+       ],
+       "target": [
+        16,
+        2.9,
+        0.5
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 83,
+       "pos": [
+        17.1,
+        4.4,
+        11.6
+       ],
+       "target": [
+        16,
+        3.0,
+        0.5
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    }
+   },
+   {
+    "id": "03_run",
+    "frames": 60,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb"
+    },
+    "look": "DAY_CINE",
+    "shadow": {
+     "focus": [
+      14,
+      0,
+      0
+     ],
+     "extent": 40
+    },
+    "motionBlur": "off",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       4,
+       2
+      ],
+      "yaw": 90,
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": -1000
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         4,
+         2
+        ]
+       },
+       {
+        "f": 60,
+        "pos": [
+         22,
+         2
+        ]
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        11,
+        3.6,
+        15
+       ],
+       "target": [
+        6,
+        2.4,
+        2
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 59,
+       "pos": [
+        28,
+        3.6,
+        14
+       ],
+       "target": [
+        23,
+        2.4,
+        2
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    }
+   },
+   {
+    "id": "04_pair",
+    "frames": 60,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb"
+    },
+    "look": "DAY_CINE",
+    "shadow": {
+     "focus": [
+      -59,
+      0,
+      -10
+     ],
+     "extent": 30
+    },
+    "motionBlur": "auto",
+    "actors": [
+     {
+      "character": "ezra",
+      "pos": [
+       -61,
+       -9
+      ],
+      "yaw": 25,
+      "talk": [
+       [
+        6,
+        30
+       ]
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ]
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       -57,
+       -9
+      ],
+      "yaw": -25,
+      "talk": [
+       [
+        32,
+        56
+       ]
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -59,
+        5.4,
+        8.0
+       ],
+       "target": [
+        -59,
+        3.0,
+        -9
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 59,
+       "pos": [
+        -59,
+        5.2,
+        6.0
+       ],
+       "target": [
+        -59,
+        3.1,
+        -9
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    }
+   },
+   {
+    "id": "05_night_walk",
+    "frames": 84,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb"
+    },
+    "look": "NIGHT_CINE",
+    "shadow": {
+     "focus": [
+      30,
+      0,
+      2
+     ],
+     "extent": 30
+    },
+    "motionBlur": "auto",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       22,
+       1
+      ],
+      "yaw": 90,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         22,
+         1
+        ]
+       },
+       {
+        "f": 84,
+        "pos": [
+         32.5,
+         1
+        ]
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 50,
+        "v": "dotSmile"
+       }
+      ],
+      "look": [
+       0.03,
+       0
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        42,
+        5.0,
+        -3.2
+       ],
+       "target": [
+        23,
+        3.0,
+        1.5
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 83,
+       "pos": [
+        40.5,
+        4.3,
+        -1.8
+       ],
+       "target": [
+        32.5,
+        3.0,
+        1.2
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    }
+   },
+   {
+    "id": "06_night_shop",
+    "frames": 72,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb"
+    },
+    "look": "NIGHT_CINE",
+    "shadow": {
+     "focus": [
+      16,
+      0,
+      -2
+     ],
+     "extent": 24
+    },
+    "motionBlur": "auto",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       16,
+       0.5
+      ],
+      "yaw": 8,
+      "talk": [
+       [
+        4,
+        56
+       ]
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 26
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "nervous"
+       },
+       {
+        "f": 26,
+        "v": "happyArcs"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        17.6,
+        4.6,
+        14.0
+       ],
+       "target": [
+        16,
+        2.9,
+        0.5
+       ],
+       "ease": "easeInOutSine"
+      },
+      {
+       "f": 71,
+       "pos": [
+        17.1,
+        4.4,
+        11.6
+       ],
+       "target": [
+        16,
+        3.0,
+        0.5
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    }
+   }
+  ],
+  "cast": {
+   "jasper": {
+    "skin": "#f3d3b4",
+    "hair": {
+     "style": "crop",
+     "color": "#8a5634"
+    },
+    "scale": 0.82,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a7a5a",
+     "browColor": "#7a4a2c",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#36b3a2"
+     },
+     "legs": {
+      "color": "#5470b0"
+     }
+    },
+    "features": [
+     "freckles"
+    ],
+    "featureColor": "#c99470",
+    "model": "models/characters/jasper.glb"
+   },
+   "ezra": {
+    "skin": "#f2cfae",
+    "hair": {
+     "style": "curtains",
+     "color": "#8a5a36"
+    },
+    "scale": 0.8,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#5a7a3a",
+     "browColor": "#7a5232",
+     "browStyle": "thin"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "zipJacket",
+      "color": "#2a9a9a",
+      "inner": "#f0c04a",
+      "trim": "#1f7a7a"
+     },
+     "legs": {
+      "color": "#5a76b0",
+      "shoes": "#f6f4ee",
+      "style": "jeans",
+      "shoeStyle": "sneaker",
+      "accent": "#2a9a9a"
+     }
+    },
+    "extras": [
+     {
+      "kind": "scarf",
+      "color": "#e8b030"
+     }
+    ],
+    "features": [
+     "freckles",
+     "rosy"
+    ],
+    "featureColor": "#c08a66"
+   }
+  }
+ },
+ "captions": [
+  {
+   "w": "MEET",
+   "f": 2
+  },
+  {
+   "w": "JASPER",
+   "f": 20
+  },
+  {
+   "w": "BUILT",
+   "f": 90
+  },
+  {
+   "w": "IN",
+   "f": 104
+  },
+  {
+   "w": "BLENDER",
+   "f": 114
+  },
+  {
+   "w": "RUNNING",
+   "f": 176
+  },
+  {
+   "w": "IN",
+   "f": 196
+  },
+  {
+   "w": "THREE.JS",
+   "f": 206
+  },
+  {
+   "w": "SAME",
+   "f": 240
+  },
+  {
+   "w": "WORLD",
+   "f": 262
+  },
+  {
+   "w": "AND",
+   "f": 292
+  },
+  {
+   "w": "AT",
+   "f": 306
+  },
+  {
+   "w": "NIGHT",
+   "f": 318
+  },
+  {
+   "w": "SAME",
+   "f": 376
+  },
+  {
+   "w": "JASPER",
+   "f": 394
+  }
+ ],
+ "audio": "audio/blender-test.wav"
+}

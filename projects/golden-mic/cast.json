@@ -1,0 +1,361 @@
+{
+ "ezra": {
+  "skin": "#f2cfae",
+  "hair": {
+   "style": "curtains",
+   "color": "#8a5a36"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "zipJacket",
+    "color": "#2a9a9a",
+    "inner": "#f0c04a",
+    "trim": "#1f7a7a"
+   },
+   "legs": {
+    "color": "#5a76b0",
+    "style": "jeans",
+    "shoes": "#f6f4ee",
+    "shoeStyle": "sneaker",
+    "accent": "#2a9a9a"
+   }
+  },
+  "extras": [
+   {
+    "kind": "scarf",
+    "color": "#e8b030"
+   }
+  ],
+  "features": [
+   "freckles",
+   "rosy"
+  ],
+  "featureColor": "#c08a66",
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#5a7a3a",
+   "browColor": "#7a5232",
+   "browStyle": "thin"
+  },
+  "scale": 0.8
+ },
+ "brock": {
+  "skin": "#f0c8a4",
+  "hair": {
+   "style": "quiff",
+   "color": "#c89a50"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2a5ad8",
+    "strip": "#f6f2e8",
+    "trim": "#f4c43a"
+   },
+   "legs": {
+    "color": "#8a8e98",
+    "style": "joggers",
+    "shoes": "#f08a2a",
+    "shoeStyle": "hightop",
+    "accent": "#2a5ad8"
+   },
+   "sleeves": {
+    "color": "#f4c43a",
+    "cuff": "#2a5ad8"
+   }
+  },
+  "extras": [
+   {
+    "kind": "watch",
+    "color": "#f4c43a",
+    "color2": "#f4f2ee"
+   }
+  ],
+  "featureColor": "#9a6a40",
+  "face": {
+   "eyeStyle": "small",
+   "eyeColor": "#4a6a9a",
+   "browColor": "#a87a3a",
+   "browStyle": "thick"
+  },
+  "scale": 0.96
+ },
+ "ruby": {
+  "skin": "#f6dcc4",
+  "hair": {
+   "style": "highBun",
+   "color": "#a8482a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "cardigan",
+    "color": "#d83a4a",
+    "inner": "#f6ecd8",
+    "trim": "#b02a3a"
+   },
+   "legs": {
+    "color": "#6a86c0",
+    "style": "jeans",
+    "shoes": "#d83a4a",
+    "shoeStyle": "sneaker"
+   }
+  },
+  "extras": [
+   {
+    "kind": "hairClip",
+    "color": "#f4c43a",
+    "color2": "#f4c43a"
+   }
+  ],
+  "features": [
+   "freckles",
+   "rosy"
+  ],
+  "featureColor": "#c07a5a",
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#4a6a3a",
+   "browColor": "#9a4a2a",
+   "browStyle": "thin"
+  },
+  "scale": 0.78
+ },
+ "tilly": {
+  "skin": "#f6dcc4",
+  "hair": {
+   "style": "pigtails",
+   "color": "#e8c060"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#8ac83a",
+    "trim": "#6aa82a"
+   },
+   "legs": {
+    "color": "#f0a8c0",
+    "style": "jeans",
+    "shoes": "#f6f4ee",
+    "shoeStyle": "sneaker"
+   }
+  },
+  "extras": [
+   {
+    "kind": "bow",
+    "color": "#f07aa0"
+   }
+  ],
+  "features": [
+   "rosy"
+  ],
+  "featureColor": "#c88a6a",
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#4a7aa8",
+   "browColor": "#c89a50",
+   "browStyle": "thin"
+  },
+  "scale": 0.66
+ },
+ "okafor": {
+  "skin": "#ecc4a0",
+  "hair": {
+   "style": "shortCurls",
+   "color": "#6a4a30"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#3a7a4a",
+    "color2": "#24502e"
+   },
+   "legs": {
+    "color": "#7a6a5a",
+    "style": "slacks",
+    "shoes": "#6a4a30",
+    "shoeStyle": "boot"
+   }
+  },
+  "extras": [
+   {
+    "kind": "apron",
+    "color": "#c8a070"
+   }
+  ],
+  "features": [
+   "beard"
+  ],
+  "featureColor": "#6a4a30",
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#5a3a24",
+   "browColor": "#6a4a30",
+   "browStyle": "thick"
+  }
+ },
+ "ezraPJ": {
+  "skin": "#f2cfae",
+  "hair": {
+   "style": "curtains",
+   "color": "#8a5a36"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "graphicTee",
+    "color": "#7ab8c8",
+    "ink": "#f6f0e0",
+    "motif": "star"
+   },
+   "legs": {
+    "color": "#4a6a8a",
+    "style": "pajama",
+    "shoes": "#f4f0e8",
+    "shoeStyle": "slides"
+   }
+  },
+  "extras": [],
+  "features": [
+   "freckles",
+   "rosy"
+  ],
+  "featureColor": "#c08a66",
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#5a7a3a",
+   "browColor": "#7a5232",
+   "browStyle": "thin"
+  },
+  "scale": 0.8
+ },
+ "townieA": {
+  "skin": "#f4d0b0",
+  "hair": {
+   "style": "ponytail",
+   "color": "#8a3a20"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "puffer",
+    "color": "#e0705a",
+    "inner": "#4a4a50"
+   },
+   "legs": {
+    "color": "#1e1e24",
+    "style": "joggers",
+    "accent": "#e0705a",
+    "shoes": "#f4f2ee",
+    "shoeStyle": "sneaker"
+   }
+  },
+  "extras": [
+   {
+    "kind": "headphones",
+    "color": "#f4f2ee",
+    "color2": "#e0705a"
+   },
+   {
+    "kind": "crossbag",
+    "color": "#a87a4a",
+    "color2": "#c8945a"
+   }
+  ],
+  "features": [
+   "lashes",
+   "freckles"
+  ]
+ },
+ "townieB": {
+  "skin": "#e8c0a0",
+  "hair": {
+   "style": "afro",
+   "color": "#5a3a26"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "zipJacket",
+    "color": "#5a6a3a",
+    "inner": "#f2f0ea"
+   },
+   "legs": {
+    "color": "#7a9ac0",
+    "style": "jeans",
+    "shoes": "#a87a4a",
+    "shoeStyle": "boot",
+    "sole": "#3a2a1e"
+   }
+  },
+  "features": [
+   "beard"
+  ],
+  "featureColor": "#6a4a34"
+ },
+ "cardKidA": {
+  "skin": "#f4d8bc",
+  "hair": {
+   "style": "braids",
+   "color": "#1a1410"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "graphicTee",
+    "color": "#b8a0e0",
+    "ink": "#ffffff",
+    "motif": "star"
+   },
+   "legs": {
+    "color": "#4a6a9a",
+    "style": "jeans",
+    "length": 0.55,
+    "shoes": "#f4f2ee",
+    "shoeStyle": "sneaker",
+    "accent": "#e05a9a"
+   },
+   "sleeves": {
+    "color": "#b8a0e0",
+    "length": 0.4
+   }
+  },
+  "extras": [
+   {
+    "kind": "backpack",
+    "color": "#e05a9a",
+    "color2": "#f4f2ee"
+   }
+  ]
+ },
+ "cardKidB": {
+  "skin": "#f4d4b8",
+  "hair": {
+   "style": "tufts",
+   "color": "#c0602a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "buttonShirt",
+    "color": "#c83a2e",
+    "check": "#2a2a30"
+   },
+   "legs": {
+    "color": "#6a6e76",
+    "style": "joggers",
+    "accent": "#f4f2ee",
+    "shoes": "#2a6ad0",
+    "shoeStyle": "sneaker"
+   },
+   "sleeves": {
+    "color": "#c83a2e",
+    "length": 0.5
+   }
+  },
+  "extras": [
+   {
+    "kind": "cap",
+    "color": "#2a6ad0",
+    "color2": "#f4f2ee"
+   }
+  ],
+  "features": [
+   "freckles"
+  ]
+ }
+}

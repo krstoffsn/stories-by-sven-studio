@@ -1,0 +1,8210 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "shots": [
+   {
+    "id": "001_L1",
+    "frames": 56,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "NIGHT_CINE",
+    "actors": [],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        6.5,
+        -14
+       ],
+       "target": [
+        0,
+        5.5,
+        -33
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 55,
+       "pos": [
+        0,
+        6.35,
+        -16.85
+       ],
+       "target": [
+        0,
+        5.5,
+        -33
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -33
+     ],
+     "extent": 40
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 30,
+      "area": [
+       -12,
+       -31,
+       12,
+       -24
+      ],
+      "facing": 0,
+      "cheer": 1,
+      "seed": 2,
+      "mood": "cheer",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": []
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "002_L1",
+    "frames": 30,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "NIGHT_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       0,
+       -1.5
+      ],
+      "yaw": 0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ],
+      "look": [
+       0,
+       0
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4.2,
+        4.4
+       ],
+       "target": [
+        0,
+        3.6,
+        -1.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 29,
+       "pos": [
+        0,
+        4.08,
+        3.22
+       ],
+       "target": [
+        0,
+        3.6,
+        -1.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -1.5
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "003_L1",
+    "frames": 78,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "NIGHT_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       0,
+       -1.5
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 0
+       },
+       {
+        "clip": "nod",
+        "at": 12
+       },
+       {
+        "clip": "nod",
+        "at": 18
+       },
+       {
+        "clip": "nod",
+        "at": 39
+       },
+       {
+        "clip": "nod",
+        "at": 50
+       },
+       {
+        "clip": "nod",
+        "at": 56
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "grittedAngry"
+       }
+      ],
+      "blink": false
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        4,
+        3.6
+       ],
+       "target": [
+        0,
+        3.7,
+        -1.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 77,
+       "pos": [
+        0,
+        3.895,
+        1.8150000000000004
+       ],
+       "target": [
+        0,
+        3.7,
+        -1.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -1.5
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "004_L2",
+    "frames": 36,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "NIGHT_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       0,
+       -1.5
+      ],
+      "yaw": 30,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 14,
+        "v": "smug"
+       }
+      ],
+      "look": [
+       0.04,
+       0
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        5.6,
+        4.6,
+        4.2
+       ],
+       "target": [
+        0,
+        3.6,
+        -1.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 35,
+       "pos": [
+        4.199999999999999,
+        4.35,
+        2.7750000000000004
+       ],
+       "target": [
+        0,
+        3.6,
+        -1.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -1.5
+     ],
+     "extent": 14
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "005_L2",
+    "frames": 67,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": []
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       0,
+       -6
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 29,
+        "v": "blank"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0,
+         -6
+        ]
+       },
+       {
+        "f": 66,
+        "pos": [
+         0,
+         4
+        ]
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid1",
+      "pos": [
+       -4.2,
+       3
+      ],
+      "yaw": 90,
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 29,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "mira",
+      "pos": [
+       4,
+       2.2
+      ],
+      "yaw": -90,
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       },
+       {
+        "f": 29,
+        "v": "worried"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid2",
+      "pos": [
+       -4.6,
+       6.4
+      ],
+      "yaw": 90,
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 29,
+        "v": "nervous"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2,
+        4.6,
+        14
+       ],
+       "target": [
+        0,
+        3.4,
+        1
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 66,
+       "pos": [
+        1.6,
+        4.359999999999999,
+        11.4
+       ],
+       "target": [
+        0,
+        3.4,
+        1
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      1
+     ],
+     "extent": 24
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "006_L3",
+    "frames": 50,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": []
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       18.4,
+       1
+      ],
+      "yaw": 0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 25,
+        "v": "blank"
+       }
+      ],
+      "look": [
+       0.03,
+       0
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        18.6,
+        4,
+        6
+       ],
+       "target": [
+        18.4,
+        3.5,
+        1
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 49,
+       "pos": [
+        18.54,
+        3.85,
+        4.5
+       ],
+       "target": [
+        18.4,
+        3.5,
+        1
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      18.4,
+      0,
+      1
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "007_L3",
+    "frames": 58,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       60,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -317
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 40,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       60,
+       7.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -317
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 40,
+        "v": "happyArcs"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid1",
+      "pos": [
+       54,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -317
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       },
+       {
+        "f": 40,
+        "v": "dotSmile"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       66,
+       7.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -317
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       },
+       {
+        "f": 40,
+        "v": "dotSmile"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid4",
+      "pos": [
+       66,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -317
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 40,
+        "v": "happyArcs"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        63.4,
+        6.6,
+        15
+       ],
+       "target": [
+        60.4,
+        3.6,
+        3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 57,
+       "pos": [
+        62.8,
+        6,
+        12.6
+       ],
+       "target": [
+        60.4,
+        3.6,
+        3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      60.4,
+      0,
+      3
+     ],
+     "extent": 20
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "008_L3",
+    "frames": 96,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       60,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -375
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 34,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        63.6,
+        4.6,
+        5.6
+       ],
+       "target": [
+        60,
+        3.9,
+        2.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 95,
+       "pos": [
+        62.7,
+        4.425,
+        4.824999999999999
+       ],
+       "target": [
+        60,
+        3.9,
+        2.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      60,
+      0,
+      2.5
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "009_L4",
+    "frames": 68,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb",
+     "extra": [
+      {
+       "file": "models/props/class_photo.glb",
+       "pos": [
+        73.9,
+        -2
+       ],
+       "y": 3.2,
+       "yaw": -90
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        66,
+        5.6,
+        -2
+       ],
+       "target": [
+        73.9,
+        5.5,
+        -2
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 67,
+       "pos": [
+        67.58,
+        5.58,
+        -2
+       ],
+       "target": [
+        73.9,
+        5.5,
+        -2
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      73.9,
+      0,
+      -2
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "010_L4",
+    "frames": 36,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb",
+     "extra": [
+      {
+       "file": "models/props/class_photo.glb",
+       "pos": [
+        73.9,
+        -2
+       ],
+       "y": 3.2,
+       "yaw": -90
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        70,
+        5,
+        -2.2
+       ],
+       "target": [
+        73.9,
+        5,
+        -2.2
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        70.975,
+        5,
+        -2.2
+       ],
+       "target": [
+        73.9,
+        5,
+        -2.2
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 35,
+       "pos": [
+        71.17,
+        5,
+        -2.2
+       ],
+       "target": [
+        73.9,
+        5,
+        -2.2
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      73.9,
+      0,
+      -2.2
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "011_L5",
+    "frames": 59,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       13,
+       4.5
+      ],
+      "yaw": 120,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 19,
+        "v": "happyArcs"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         13,
+         4.5
+        ]
+       },
+       {
+        "f": 58,
+        "pos": [
+         19,
+         2.8
+        ]
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        12,
+        5.2,
+        16
+       ],
+       "target": [
+        18,
+        3.8,
+        2
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 58,
+       "pos": [
+        12.9,
+        4.99,
+        13.9
+       ],
+       "target": [
+        18,
+        3.8,
+        2
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      18,
+      0,
+      2
+     ],
+     "extent": 30
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "012_L5",
+    "frames": 43,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -634
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        23,
+        3.4,
+        8
+       ],
+       "target": [
+        21,
+        3,
+        1
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 42,
+       "pos": [
+        22.5,
+        3.3,
+        6.25
+       ],
+       "target": [
+        21,
+        3,
+        1
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      1
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "013_L5",
+    "frames": 36,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -677
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 5,
+        "v": "laugh"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        19.8,
+        4.3,
+        3.4
+       ],
+       "target": [
+        20.4,
+        3.8,
+        0.4
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 35,
+       "pos": [
+        19.95,
+        4.175,
+        2.65
+       ],
+       "target": [
+        20.4,
+        3.8,
+        0.4
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      20.4,
+      0,
+      0.4
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "014_L5",
+    "frames": 53,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -713
+       },
+       {
+        "clip": "pointUp",
+        "at": 16
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 16,
+        "v": "happyArcs"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 34,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        24.4,
+        3.6,
+        9.6
+       ],
+       "target": [
+        25.6,
+        3,
+        1.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 52,
+       "pos": [
+        24.7,
+        3.45,
+        7.6
+       ],
+       "target": [
+        25.6,
+        3,
+        1.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      25.6,
+      0,
+      1.6
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "015_L6",
+    "frames": 46,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -766
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 15,
+        "v": "bigHappy"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "mayor",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -766
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 19,
+        "v": "nervous"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        16.8,
+        6,
+        -4.4
+       ],
+       "target": [
+        21,
+        4.3,
+        3.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 45,
+       "pos": [
+        17.64,
+        5.66,
+        -2.8600000000000003
+       ],
+       "target": [
+        21,
+        4.3,
+        3.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      3.3
+     ],
+     "extent": 14
+    },
+    "vfx": [
+     {
+      "type": "cloud",
+      "pos": [
+       21,
+       7.9,
+       3.3
+      ],
+      "size": 2.6,
+      "dark": 0.5,
+      "rain": 0.4,
+      "appear": 19,
+      "pour": 46,
+      "vanish": 999
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "016_L6",
+    "frames": 34,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "mayor",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -812
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        5,
+        0
+       ],
+       "target": [
+        21,
+        4.4,
+        3.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 33,
+       "pos": [
+        21.21,
+        4.82,
+        0.9899999999999999
+       ],
+       "target": [
+        21,
+        4.4,
+        3.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      3.3
+     ],
+     "extent": 10
+    },
+    "vfx": [
+     {
+      "type": "cloud",
+      "pos": [
+       21,
+       7.9,
+       3.3
+      ],
+      "size": 2.6,
+      "dark": 0.7,
+      "rain": 1.2,
+      "appear": -30,
+      "pour": 0,
+      "vanish": 999
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "017_L7",
+    "frames": 29,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 22,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "look": [
+       0,
+       0
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid1",
+      "pos": [
+       16.8,
+       7.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid2",
+      "pos": [
+       19.4,
+       8.2
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "mira",
+      "pos": [
+       22.8,
+       7.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       25.2,
+       8.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       21,
+       9.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -846
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        28,
+        11,
+        17
+       ],
+       "target": [
+        21,
+        3.5,
+        1
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 28,
+       "pos": [
+        26.6,
+        9.5,
+        13.8
+       ],
+       "target": [
+        21,
+        3.5,
+        1
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      1
+     ],
+     "extent": 26
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 26,
+      "area": [
+       13,
+       7,
+       29,
+       13.5
+      ],
+      "facing": 180,
+      "seed": 4,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": [
+       [
+        16.8,
+        7.4,
+        1.5
+       ],
+       [
+        19.4,
+        8.2,
+        1.5
+       ],
+       [
+        22.8,
+        7.6,
+        1.5
+       ],
+       [
+        25.2,
+        8.4,
+        1.5
+       ],
+       [
+        21,
+        9.6,
+        1.5
+       ],
+       [
+        21,
+        5.5,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "018_L8",
+    "frames": 35,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -875
+       },
+       {
+        "clip": "handUpQuick",
+        "at": 18
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       },
+       {
+        "f": 22,
+        "v": "eyesClosedTalk"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        18
+       ],
+       [
+        18,
+        22
+       ],
+       [
+        22,
+        26
+       ],
+       [
+        26,
+        33
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        2.0999999999999996
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 34,
+       "pos": [
+        21.21,
+        4.74,
+        1.0799999999999998
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "019_L9",
+    "frames": 87,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -910
+       },
+       {
+        "clip": "nod",
+        "at": 33
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 68,
+        "v": "blank"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        15
+       ],
+       [
+        27,
+        33
+       ],
+       [
+        33,
+        40
+       ],
+       [
+        40,
+        46
+       ],
+       [
+        46,
+        51
+       ],
+       [
+        51,
+        59
+       ],
+       [
+        68,
+        80
+       ],
+       [
+        80,
+        87
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.3,
+        -0.10000000000000009
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 86,
+       "pos": [
+        21.21,
+        4.21,
+        0.9199999999999999
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      3.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "020_L9",
+    "frames": 60,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -997
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 19,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid1",
+      "pos": [
+       16.8,
+       7.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -997
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 64,
+        "v": "laugh"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid2",
+      "pos": [
+       19.4,
+       8.2
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -997
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 64,
+        "v": "laugh"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "mira",
+      "pos": [
+       22.8,
+       7.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -997
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 64,
+        "v": "laugh"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       25.2,
+       8.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -997
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 64,
+        "v": "laugh"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       21,
+       9.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -997
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 64,
+        "v": "laugh"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        17.6,
+        6.4,
+        -1.6
+       ],
+       "target": [
+        21.6,
+        3.4,
+        8.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 59,
+       "pos": [
+        18.200000000000003,
+        5.95,
+        -0.07000000000000028
+       ],
+       "target": [
+        21.6,
+        3.4,
+        8.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21.6,
+      0,
+      8.6
+     ],
+     "extent": 18
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 26,
+      "area": [
+       13,
+       7,
+       29,
+       13.5
+      ],
+      "facing": 180,
+      "seed": 4,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": [
+       [
+        16.8,
+        7.4,
+        1.5
+       ],
+       [
+        19.4,
+        8.2,
+        1.5
+       ],
+       [
+        22.8,
+        7.6,
+        1.5
+       ],
+       [
+        25.2,
+        8.4,
+        1.5
+       ],
+       [
+        21,
+        9.6,
+        1.5
+       ],
+       [
+        21,
+        5.5,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "021_L9",
+    "frames": 67,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1057
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 7,
+        "v": "blank"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        7,
+        16
+       ],
+       [
+        16,
+        34
+       ],
+       [
+        34,
+        43
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.3,
+        0.09999999999999964
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 66,
+       "pos": [
+        21.240000000000002,
+        4.24,
+        0.7399999999999998
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      3.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "022_L10",
+    "frames": 53,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       21,
+       9.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 12
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        20.2,
+        4.4,
+        5.8
+       ],
+       "target": [
+        21,
+        3.9,
+        9.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 52,
+       "pos": [
+        20.4,
+        4.275,
+        6.75
+       ],
+       "target": [
+        21,
+        3.9,
+        9.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      9.6
+     ],
+     "extent": 12
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 26,
+      "area": [
+       13,
+       7,
+       29,
+       13.5
+      ],
+      "facing": 180,
+      "seed": 4,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": [
+       [
+        16.8,
+        7.4,
+        1.5
+       ],
+       [
+        19.4,
+        8.2,
+        1.5
+       ],
+       [
+        22.8,
+        7.6,
+        1.5
+       ],
+       [
+        25.2,
+        8.4,
+        1.5
+       ],
+       [
+        21,
+        9.6,
+        1.5
+       ],
+       [
+        21,
+        5.5,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "023_L10",
+    "frames": 32,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": []
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       80,
+       -9.2
+      ],
+      "yaw": 60,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ],
+      "blink": false
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       88.5,
+       -13
+      ],
+      "yaw": -60,
+      "clips": [
+       {
+        "clip": "castForward",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 16,
+        "v": "bigHappy"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 42,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        86,
+        4,
+        -4
+       ],
+       "target": [
+        80,
+        3.6,
+        -9.2
+       ]
+      },
+      {
+       "f": 31,
+       "pos": [
+        85.52,
+        3.968,
+        -4.416
+       ],
+       "target": [
+        80,
+        3.6,
+        -9.2
+       ]
+      }
+     ],
+     "shake": [
+      {
+       "f0": 16,
+       "f1": 24,
+       "ampDeg": [
+        2.4,
+        1.44
+       ],
+       "mode": "alt",
+       "decay": 0.6
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      80,
+      0,
+      -9.2
+     ],
+     "extent": 16
+    },
+    "vfx": [
+     {
+      "type": "props",
+      "items": [
+       {
+        "shape": "ball",
+        "pos": [
+         87.6,
+         4.2,
+         -12.4
+        ],
+        "size": [
+         0.55,
+         0.55,
+         0.55
+        ],
+        "color": "#d8443a",
+        "move": {
+         "to": [
+          80.3,
+          3.75,
+          -8.9
+         ],
+         "f0": 2,
+         "f1": 16
+        }
+       }
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "024_L10",
+    "frames": 36,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": []
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       80,
+       -9.2
+      ],
+      "yaw": 20,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ],
+      "blink": false
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        81.6,
+        4,
+        -5
+       ],
+       "target": [
+        80,
+        3.7,
+        -9.2
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 35,
+       "pos": [
+        81.11999999999999,
+        3.91,
+        -6.26
+       ],
+       "target": [
+        80,
+        3.7,
+        -9.2
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      80,
+      0,
+      -9.2
+     ],
+     "extent": 10
+    },
+    "vfx": [
+     {
+      "type": "props",
+      "items": [
+       {
+        "shape": "ball",
+        "pos": [
+         80.6,
+         0.55,
+         -7.6
+        ],
+        "size": [
+         0.55,
+         0.55,
+         0.55
+        ],
+        "color": "#d8443a"
+       }
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "025_L11",
+    "frames": 127,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1245
+       },
+       {
+        "clip": "handUpQuick",
+        "at": 62
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryTalk"
+       },
+       {
+        "f": 62,
+        "v": "smug"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        12
+       ],
+       [
+        44,
+        56
+       ],
+       [
+        56,
+        59
+       ],
+       [
+        59,
+        62
+       ],
+       [
+        62,
+        65
+       ],
+       [
+        64,
+        68
+       ],
+       [
+        68,
+        71
+       ],
+       [
+        71,
+        77
+       ],
+       [
+        77,
+        82
+       ],
+       [
+        85,
+        88
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        1.9000000000000001
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 126,
+       "pos": [
+        21.195,
+        4.7299999999999995,
+        0.7800000000000002
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "026_L12",
+    "frames": 84,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1372
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 65,
+        "v": "blank"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        12
+       ],
+       [
+        24,
+        31
+       ],
+       [
+        31,
+        35
+       ],
+       [
+        35,
+        43
+       ],
+       [
+        65,
+        71
+       ],
+       [
+        71,
+        76
+       ],
+       [
+        76,
+        79
+       ],
+       [
+        79,
+        84
+       ]
+      ],
+      "look": [
+       0,
+       0
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.3,
+        -0.10000000000000009
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 83,
+       "pos": [
+        21.21,
+        4.21,
+        0.9199999999999999
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      3.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "027_L12",
+    "frames": 37,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1456
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 10,
+        "v": "blank"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        10
+       ],
+       [
+        10,
+        15
+       ],
+       [
+        15,
+        23
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.3,
+        0.09999999999999964
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 36,
+       "pos": [
+        21.240000000000002,
+        4.24,
+        0.7399999999999998
+       ],
+       "target": [
+        21,
+        4,
+        3.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      3.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "028_L12",
+    "frames": 54,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1493
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 34,
+        "v": "blank"
+       }
+      ],
+      "talk": [
+       [
+        13,
+        30
+       ],
+       [
+        30,
+        34
+       ],
+       [
+        34,
+        40
+       ],
+       [
+        40,
+        47
+       ],
+       [
+        47,
+        50
+       ],
+       [
+        50,
+        54
+       ]
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid1",
+      "pos": [
+       16.8,
+       7.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1493
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "scream"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid2",
+      "pos": [
+       19.4,
+       8.2
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1493
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "scream"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "mira",
+      "pos": [
+       22.8,
+       7.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1493
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "scream"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       25.2,
+       8.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1493
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "scream"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       21,
+       9.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1493
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "scream"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        17.6,
+        6.4,
+        -1.6
+       ],
+       "target": [
+        21.6,
+        3.4,
+        8.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 53,
+       "pos": [
+        18.200000000000003,
+        5.95,
+        -0.07000000000000028
+       ],
+       "target": [
+        21.6,
+        3.4,
+        8.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21.6,
+      0,
+      8.6
+     ],
+     "extent": 18
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 26,
+      "area": [
+       13,
+       7,
+       29,
+       13.5
+      ],
+      "facing": 180,
+      "seed": 4,
+      "mood": "panic",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": [
+       [
+        16.8,
+        7.4,
+        1.5
+       ],
+       [
+        19.4,
+        8.2,
+        1.5
+       ],
+       [
+        22.8,
+        7.6,
+        1.5
+       ],
+       [
+        25.2,
+        8.4,
+        1.5
+       ],
+       [
+        21,
+        9.6,
+        1.5
+       ],
+       [
+        21,
+        5.5,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "029_L12",
+    "frames": 77,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1547
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 27,
+        "v": "laugh"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        2.0999999999999996
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 76,
+       "pos": [
+        21.21,
+        4.74,
+        1.0799999999999998
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "030_L13",
+    "frames": 82,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1624
+       },
+       {
+        "clip": "shrugOut",
+        "at": 43
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 53,
+        "v": "smug"
+       }
+      ],
+      "talk": [
+       [
+        53,
+        57
+       ],
+       [
+        57,
+        63
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        2.3
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 81,
+       "pos": [
+        21.225,
+        4.75,
+        1.4
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "031_L14",
+    "frames": 18,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1706
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1706
+       },
+       {
+        "clip": "nod",
+        "at": 0
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        22.4,
+        5,
+        8.7
+       ],
+       "target": [
+        21,
+        4.3999999999999995,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 17,
+       "pos": [
+        22.119999999999997,
+        4.88,
+        6.699999999999999
+       ],
+       "target": [
+        21,
+        4.3999999999999995,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "032_L14",
+    "frames": 33,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1724
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       },
+       {
+        "f": 19,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "dex_inch",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1724
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        22.4,
+        5,
+        8.7
+       ],
+       "target": [
+        21,
+        4.3999999999999995,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 32,
+       "pos": [
+        22.119999999999997,
+        4.88,
+        6.699999999999999
+       ],
+       "target": [
+        21,
+        4.3999999999999995,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 12
+    },
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 2.2,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "033_L14",
+    "frames": 62,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1757
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        1.4999999999999998
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        21.21,
+        4.74,
+        0.6599999999999998
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 61,
+       "pos": [
+        21.195,
+        4.7299999999999995,
+        0.5199999999999999
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 12,
+       "ampDeg": [
+        1,
+        0.6
+       ],
+       "mode": "alt",
+       "decay": 0.6
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 2.2,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "034_L15",
+    "frames": 34,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1819
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 10,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        1.3
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 33,
+       "pos": [
+        21.240000000000002,
+        4.76,
+        0.78
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 2.2,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "035_L15",
+    "frames": 40,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1853
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21.3,
+        4.8,
+        1.0999999999999999
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ]
+      },
+      {
+       "f": 39,
+       "pos": [
+        21.276,
+        4.784,
+        0.9079999999999999
+       ],
+       "target": [
+        21,
+        4.6,
+        -1.3
+       ]
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 8,
+       "ampDeg": [
+        1.6,
+        0.96
+       ],
+       "mode": "alt",
+       "decay": 0.6
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 10
+    },
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 2.2,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "036_L16",
+    "frames": 62,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -1893
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        19.8,
+        4.3,
+        3.2
+       ],
+       "target": [
+        20.4,
+        3.8,
+        0.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 61,
+       "pos": [
+        19.95,
+        4.175,
+        2.5250000000000004
+       ],
+       "target": [
+        20.4,
+        3.8,
+        0.5
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 15,
+       "f1": 29,
+       "ampDeg": [
+        1.4,
+        0.84
+       ],
+       "mode": "alt",
+       "decay": 0.6
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      20.4,
+      0,
+      0.5
+     ],
+     "extent": 10
+    },
+    "vfx": [
+     {
+      "type": "embers",
+      "count": 90,
+      "box": [
+       1.2,
+       1.4,
+       1.2
+      ],
+      "centre": [
+       20.4,
+       4.2,
+       0.6
+      ],
+      "size": 0.14,
+      "gain": 2.6
+     }
+    ],
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 2.2,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "037_L17",
+    "frames": 26,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "kid1",
+      "pos": [
+       16.8,
+       7.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1955
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 14,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid2",
+      "pos": [
+       19.4,
+       8.2
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1955
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 14,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "mira",
+      "pos": [
+       22.8,
+       7.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1955
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 14,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       25.2,
+       8.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1955
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 14,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       21,
+       9.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1955
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 14,
+        "v": "blank"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21,
+        4.8,
+        1.4
+       ],
+       "target": [
+        21,
+        4,
+        8.8
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 25,
+       "pos": [
+        21,
+        4.64,
+        2.88
+       ],
+       "target": [
+        21,
+        4,
+        8.8
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      8.8
+     ],
+     "extent": 18
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 26,
+      "area": [
+       13,
+       7,
+       29,
+       13.5
+      ],
+      "facing": 180,
+      "seed": 4,
+      "mood": "panic",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": [
+       [
+        16.8,
+        7.4,
+        1.5
+       ],
+       [
+        19.4,
+        8.2,
+        1.5
+       ],
+       [
+        22.8,
+        7.6,
+        1.5
+       ],
+       [
+        25.2,
+        8.4,
+        1.5
+       ],
+       [
+        21,
+        9.6,
+        1.5
+       ],
+       [
+        21,
+        5.5,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 2.2,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "038_L17",
+    "frames": 40,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "kid1",
+      "pos": [
+       16.8,
+       7.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1981
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid2",
+      "pos": [
+       19.4,
+       8.2
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1981
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "mira",
+      "pos": [
+       22.8,
+       7.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1981
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       25.2,
+       8.4
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1981
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       21,
+       9.6
+      ],
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "holdUp",
+        "at": -1981
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true,
+      "prop": "phone"
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21,
+        4.8,
+        1.4
+       ],
+       "target": [
+        21,
+        4,
+        8.8
+       ]
+      },
+      {
+       "f": 39,
+       "pos": [
+        21,
+        4.736,
+        1.992
+       ],
+       "target": [
+        21,
+        4,
+        8.8
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      8.8
+     ],
+     "extent": 18
+    },
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 0,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "039_L18",
+    "frames": 14,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       21,
+       -1.3
+      ],
+      "y": 0.3,
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2021
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "dex_two",
+      "pos": [
+       21,
+       3.3
+      ],
+      "y": 0.3,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2021
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        22.4,
+        5,
+        8.7
+       ],
+       "target": [
+        21,
+        4.3999999999999995,
+        -1.3
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 13,
+       "pos": [
+        22.119999999999997,
+        4.88,
+        6.699999999999999
+       ],
+       "target": [
+        21,
+        4.3999999999999995,
+        -1.3
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 7,
+       "f1": 19,
+       "ampDeg": [
+        2,
+        1.2
+       ],
+       "mode": "alt",
+       "decay": 0.6
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      -1.3
+     ],
+     "extent": 12
+    },
+    "lookOverrides": {
+     "post": {
+      "toneMapping": "neutral",
+      "exposure": 3,
+      "bloom": {
+       "strength": 0.26,
+       "radius": 0.65,
+       "threshold": 0.85
+      },
+      "ao": {
+       "radius": 1.8,
+       "intensity": 1.7
+      },
+      "grade": {
+       "saturation": 1.06,
+       "contrast": 1.09,
+       "lift": [
+        0,
+        0.012,
+        0.035
+       ],
+       "gain": [
+        1.06,
+        1,
+        0.93
+       ],
+       "gamma": 1,
+       "vignette": 0.22
+      },
+      "dof": {
+       "aperture": 0.0007,
+       "maxblur": 0.009
+      }
+     }
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "040_L18",
+    "frames": 50,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       15.6,
+       3.6
+      ],
+      "y": -1.5,
+      "yaw": -25.9,
+      "clips": [
+       {
+        "clip": "hugKnees",
+        "at": -2035
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "blank"
+       },
+       {
+        "f": 25,
+        "v": "worried"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 42,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        12,
+        4.6,
+        11
+       ],
+       "target": [
+        15.6,
+        2.4,
+        3.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 49,
+       "pos": [
+        12.72,
+        4.16,
+        9.52
+       ],
+       "target": [
+        15.6,
+        2.4,
+        3.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      15.6,
+      0,
+      3.6
+     ],
+     "extent": 14
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 26,
+      "area": [
+       13,
+       7,
+       29,
+       13.5
+      ],
+      "facing": 180,
+      "seed": 4,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": [
+       [
+        16.8,
+        7.4,
+        1.5
+       ],
+       [
+        19.4,
+        8.2,
+        1.5
+       ],
+       [
+        22.8,
+        7.6,
+        1.5
+       ],
+       [
+        25.2,
+        8.4,
+        1.5
+       ],
+       [
+        21,
+        9.6,
+        1.5
+       ],
+       [
+        21,
+        5.5,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "041_L18",
+    "frames": 55,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       15.6,
+       3.6
+      ],
+      "y": -1.5,
+      "yaw": -18.4,
+      "clips": [
+       {
+        "clip": "hugKnees",
+        "at": -2085
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "dotSmile"
+       },
+       {
+        "f": 24,
+        "v": "happyArcs"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        9
+       ],
+       [
+        19,
+        24
+       ],
+       [
+        24,
+        27
+       ],
+       [
+        27,
+        37
+       ]
+      ],
+      "look": [
+       0.03,
+       -0.04
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        14,
+        1.1,
+        8.4
+       ],
+       "target": [
+        15.6,
+        2.7,
+        3.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 54,
+       "pos": [
+        14.4,
+        1.5,
+        7.2
+       ],
+       "target": [
+        15.6,
+        2.7,
+        3.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      15.6,
+      0,
+      3.6
+     ],
+     "extent": 8
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "042_L19",
+    "frames": 43,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       15.6,
+       3.6
+      ],
+      "y": -1.5,
+      "yaw": 21.4,
+      "clips": [
+       {
+        "clip": "hugKnees",
+        "at": -2140
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 11,
+        "v": "nervous"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        7
+       ],
+       [
+        7,
+        11
+       ],
+       [
+        11,
+        16
+       ],
+       [
+        16,
+        22
+       ],
+       [
+        22,
+        30
+       ]
+      ],
+      "look": [
+       0.02,
+       -0.05
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        17.4,
+        1.1,
+        8.2
+       ],
+       "target": [
+        15.6,
+        2.7,
+        3.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 42,
+       "pos": [
+        17.04,
+        1.4200000000000002,
+        7.279999999999999
+       ],
+       "target": [
+        15.6,
+        2.7,
+        3.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      15.6,
+      0,
+      3.6
+     ],
+     "extent": 8
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "043_L19",
+    "frames": 99,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       17.4,
+       4.6
+      ],
+      "yaw": -129.3,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 43,
+        "v": "smug"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        9,
+        14
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        17,
+        24
+       ],
+       [
+        43,
+        47
+       ],
+       [
+        47,
+        53
+       ],
+       [
+        53,
+        56
+       ],
+       [
+        56,
+        60
+       ],
+       [
+        60,
+        74
+       ]
+      ],
+      "look": [
+       0,
+       0.04
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        15.2,
+        2,
+        2.8
+       ],
+       "target": [
+        17.4,
+        3.9,
+        4.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 98,
+       "pos": [
+        15.639999999999999,
+        2.38,
+        3.1599999999999997
+       ],
+       "target": [
+        17.4,
+        3.9,
+        4.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      17.4,
+      0,
+      4.6
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "044_L20",
+    "frames": 75,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/debate_table.glb",
+       "pos": [
+        21,
+        1
+       ]
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       21,
+       3.6
+      ],
+      "yaw": 0,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 32,
+        "v": "blank"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         21,
+         3.6
+        ]
+       },
+       {
+        "f": 74,
+        "pos": [
+         21,
+         9
+        ]
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        21,
+        4.6,
+        14
+       ],
+       "target": [
+        21,
+        3.6,
+        4
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 74,
+       "pos": [
+        21,
+        4.3999999999999995,
+        12
+       ],
+       "target": [
+        21,
+        3.6,
+        4
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      21,
+      0,
+      4
+     ],
+     "extent": 18
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 12,
+      "area": [
+       12,
+       7,
+       18.5,
+       13.5
+      ],
+      "facing": 90,
+      "seed": 4,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": []
+     },
+     {
+      "palette": "modern",
+      "count": 12,
+      "area": [
+       23.5,
+       7,
+       30,
+       13.5
+      ],
+      "facing": -90,
+      "seed": 5,
+      "mood": "stunned",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": []
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "045_L20",
+    "frames": 79,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": []
+    },
+    "look": "NIGHT_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       -8,
+       2
+      ],
+      "yaw": -90,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       },
+       {
+        "clip": "nod",
+        "at": 0
+       },
+       {
+        "clip": "nod",
+        "at": 22
+       },
+       {
+        "clip": "nod",
+        "at": 51
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "grittedAngry"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -8,
+         2
+        ]
+       },
+       {
+        "f": 78,
+        "pos": [
+         -20,
+         2
+        ]
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -14,
+        4.4,
+        13
+       ],
+       "target": [
+        -14,
+        3.4,
+        2
+       ]
+      },
+      {
+       "f": 78,
+       "pos": [
+        -14,
+        4.32,
+        12.12
+       ],
+       "target": [
+        -14,
+        3.4,
+        2
+       ]
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      -14,
+      0,
+      2
+     ],
+     "extent": 30
+    },
+    "crowds": [
+     {
+      "palette": "modern",
+      "count": 24,
+      "area": [
+       -40,
+       26,
+       0,
+       31
+      ],
+      "facing": 0,
+      "cheer": 1,
+      "seed": 7,
+      "mood": "cheer",
+      "walk": 0,
+      "walkDir": 90,
+      "bothWays": true,
+      "keepOut": []
+     }
+    ],
+    "motionBlur": "auto"
+   },
+   {
+    "id": "046_L21",
+    "frames": 62,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/sign_unless.glb",
+       "pos": [
+        24,
+        1.5
+       ],
+       "yaw": -15
+      }
+     ]
+    },
+    "look": "NIGHT_CINE",
+    "actors": [
+     {
+      "character": "debate_crack",
+      "pos": [
+       22,
+       3
+      ],
+      "yaw": -40,
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -1000
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 26,
+        "v": "nervous"
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         22,
+         3
+        ]
+       },
+       {
+        "f": 61,
+        "pos": [
+         15,
+         8.5
+        ]
+       }
+      ],
+      "blink": true,
+      "prop": "sack"
+     }
+    ],
+    "camera": {
+     "fov": 44,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        11.5,
+        4.6,
+        15
+       ],
+       "target": [
+        18,
+        3.4,
+        5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 61,
+       "pos": [
+        12.475,
+        4.42,
+        13.5
+       ],
+       "target": [
+        18,
+        3.4,
+        5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      18,
+      0,
+      5
+     ],
+     "extent": 24
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "047_L21",
+    "frames": 111,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/sign_unless.glb",
+       "pos": [
+        24,
+        1.5
+       ],
+       "yaw": -15
+      }
+     ]
+    },
+    "look": "NIGHT_CINE",
+    "actors": [],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        23,
+        2.6,
+        10.4
+       ],
+       "target": [
+        24.2,
+        3,
+        1.6
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 110,
+       "pos": [
+        23.24,
+        2.68,
+        8.64
+       ],
+       "target": [
+        24.2,
+        3,
+        1.6
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      24.2,
+      0,
+      1.6
+     ],
+     "extent": 12
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "048_L22",
+    "frames": 36,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "jasper",
+      "pos": [
+       60,
+       7.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2609
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       },
+       {
+        "f": 18,
+        "v": "smug"
+       }
+      ],
+      "talk": [
+       [
+        0,
+        13
+       ],
+       [
+        13,
+        18
+       ],
+       [
+        18,
+        23
+       ],
+       [
+        23,
+        28
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        60.4,
+        4.3,
+        4.2
+       ],
+       "target": [
+        60,
+        3.9,
+        7.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 35,
+       "pos": [
+        60.3,
+        4.2,
+        5.025
+       ],
+       "target": [
+        60,
+        3.9,
+        7.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      60,
+      0,
+      7.5
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "049_L22",
+    "frames": 59,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       60,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2645
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 26,
+        "v": "blank"
+       }
+      ],
+      "look": [
+       0,
+       0
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        60.3,
+        4,
+        -1
+       ],
+       "target": [
+        60,
+        3.9,
+        2.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 58,
+       "pos": [
+        60.224999999999994,
+        3.975,
+        -0.125
+       ],
+       "target": [
+        60,
+        3.9,
+        2.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      60,
+      0,
+      2.5
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "050_L22",
+    "frames": 53,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/mask_off_rooms.glb"
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       60,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2704
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "jasper",
+      "pos": [
+       60,
+       7.5
+      ],
+      "y": 0.2,
+      "yaw": 180,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2704
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid1",
+      "pos": [
+       54,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": 160,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2704
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid4",
+      "pos": [
+       66,
+       2.5
+      ],
+      "y": 0.2,
+      "yaw": -160,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2704
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 15,
+        "v": "nervous"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "kid3",
+      "pos": [
+       66,
+       7.5
+      ],
+      "y": 0.2,
+      "yaw": -160,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2704
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 15,
+        "v": "blank"
+       }
+      ],
+      "blink": true
+     },
+     {
+      "character": "mira",
+      "pos": [
+       54,
+       7.5
+      ],
+      "y": 0.2,
+      "yaw": 160,
+      "clips": [
+       {
+        "clip": "sit",
+        "at": -2704
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "nervous"
+       },
+       {
+        "f": 15,
+        "v": "worried"
+       }
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        60,
+        5.4,
+        -6
+       ],
+       "target": [
+        60,
+        3.6,
+        4.5
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 52,
+       "pos": [
+        60,
+        5.04,
+        -3.9
+       ],
+       "target": [
+        60,
+        3.6,
+        4.5
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      60,
+      0,
+      4.5
+     ],
+     "extent": 18
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "051_L23",
+    "frames": 50,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/picture_day.glb",
+       "pos": [
+        17,
+        1
+       ],
+       "yaw": 10
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        16,
+        4.6,
+        11
+       ],
+       "target": [
+        18,
+        3.4,
+        1
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 49,
+       "pos": [
+        16.4,
+        4.359999999999999,
+        9
+       ],
+       "target": [
+        18,
+        3.4,
+        1
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      18,
+      0,
+      1
+     ],
+     "extent": 14
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "052_L23",
+    "frames": 50,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/picture_day.glb",
+       "pos": [
+        17,
+        1
+       ],
+       "yaw": 10
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "photographer",
+      "pos": [
+       13.8,
+       1.8
+      ],
+      "yaw": 10,
+      "clips": [
+       {
+        "clip": "handUpQuick",
+        "at": 35
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "neutralTalk"
+       },
+       {
+        "f": 35,
+        "v": "angryTalk"
+       }
+      ],
+      "talk": [
+       [
+        35,
+        41
+       ]
+      ],
+      "blink": true
+     }
+    ],
+    "camera": {
+     "fov": 38,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        14.6,
+        4.8,
+        6.4
+       ],
+       "target": [
+        13.8,
+        4.4,
+        1.8
+       ],
+       "ease": "linear"
+      },
+      {
+       "f": 49,
+       "pos": [
+        14.36,
+        4.68,
+        5.0200000000000005
+       ],
+       "target": [
+        13.8,
+        4.4,
+        1.8
+       ],
+       "ease": "linear"
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      13.8,
+      0,
+      1.8
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   },
+   {
+    "id": "053_L23",
+    "frames": 56,
+    "set": "model",
+    "setParams": {
+     "file": "models/environments/maple_corner.glb",
+     "extra": [
+      {
+       "file": "models/props/picture_day.glb",
+       "pos": [
+        17,
+        1
+       ],
+       "yaw": 10
+      }
+     ]
+    },
+    "look": "DAY_CINE",
+    "actors": [
+     {
+      "character": "dex",
+      "pos": [
+       18.4,
+       1
+      ],
+      "yaw": 0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       }
+      ],
+      "blink": false
+     }
+    ],
+    "camera": {
+     "fov": 36,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        18.6,
+        3.9,
+        6.2
+       ],
+       "target": [
+        18.4,
+        3.6,
+        1
+       ]
+      },
+      {
+       "f": 8,
+       "pos": [
+        18.52,
+        3.78,
+        4.12
+       ],
+       "target": [
+        18.4,
+        3.6,
+        1
+       ],
+       "ease": "easeOutCubic"
+      },
+      {
+       "f": 55,
+       "pos": [
+        18.51,
+        3.765,
+        3.86
+       ],
+       "target": [
+        18.4,
+        3.6,
+        1
+       ],
+       "ease": "linear"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 0,
+       "f1": 10,
+       "ampDeg": [
+        1.2,
+        0.72
+       ],
+       "mode": "alt",
+       "decay": 0.6
+      }
+     ]
+    },
+    "shadow": {
+     "focus": [
+      18.4,
+      0,
+      1
+     ],
+     "extent": 10
+    },
+    "motionBlur": "auto"
+   }
+  ],
+  "cast": {
+   "dex": {
+    "skin": "#f6d8bc",
+    "hair": {
+     "style": "crop",
+     "color": "#4a3428"
+    },
+    "scale": 0.82,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#5a4a3a",
+     "browColor": "#4a3428",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#6b7a48"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/dex.glb"
+   },
+   "dex_inch": {
+    "skin": "#f6d8bc",
+    "hair": {
+     "style": "crop",
+     "color": "#4a3428"
+    },
+    "scale": 0.82,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#5a4a3a",
+     "browColor": "#4a3428",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#6b7a48"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/dex_inch.glb"
+   },
+   "dex_two": {
+    "skin": "#f6d8bc",
+    "hair": {
+     "style": "crop",
+     "color": "#4a3428"
+    },
+    "scale": 0.82,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#5a4a3a",
+     "browColor": "#4a3428",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#6b7a48"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/dex_two.glb"
+   },
+   "debate": {
+    "skin": "#f3d0ae",
+    "hair": {
+     "style": "crop",
+     "color": "#a88040"
+    },
+    "scale": 1,
+    "face": {
+     "eyeStyle": "small",
+     "eyeColor": "#4a5a6a",
+     "browColor": "#a88040",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#8e3b46"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/debate_guy.glb"
+   },
+   "debate_crack": {
+    "skin": "#f3d0ae",
+    "hair": {
+     "style": "crop",
+     "color": "#a88040"
+    },
+    "scale": 1,
+    "face": {
+     "eyeStyle": "small",
+     "eyeColor": "#4a5a6a",
+     "browColor": "#a88040",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#8e3b46"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/debate_guy_crack.glb"
+   },
+   "mayor": {
+    "skin": "#f5d6b8",
+    "hair": {
+     "style": "crop",
+     "color": "#9a948c"
+    },
+    "scale": 1,
+    "face": {
+     "eyeStyle": "small",
+     "eyeColor": "#5a6a7a",
+     "browColor": "#9a948c",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#2f4a7a"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/mayor.glb"
+   },
+   "photographer": {
+    "skin": "#f2d2b4",
+    "hair": {
+     "style": "crop",
+     "color": "#6a4632"
+    },
+    "scale": 1,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#5a4a3a",
+     "browColor": "#6a4632",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#7b5cc4"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/photographer.glb"
+   },
+   "jasper": {
+    "skin": "#f3d3b4",
+    "hair": {
+     "style": "crop",
+     "color": "#8a5634"
+    },
+    "scale": 0.82,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a7a5a",
+     "browColor": "#7a4a2c",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#36b3a2"
+     },
+     "legs": {
+      "color": "#5470b0"
+     }
+    },
+    "features": [
+     "freckles"
+    ],
+    "featureColor": "#c99470",
+    "model": "models/characters/jasper.glb"
+   },
+   "kid1": {
+    "skin": "#f2d0b0",
+    "hair": {
+     "style": "crop",
+     "color": "#5a3a2a"
+    },
+    "scale": 0.8,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a5a7a",
+     "browColor": "#5a3a2a",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#5aa05a"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/kid1.glb"
+   },
+   "kid2": {
+    "skin": "#f6d8bc",
+    "hair": {
+     "style": "crop",
+     "color": "#5a3a2a"
+    },
+    "scale": 0.8,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a5a7a",
+     "browColor": "#5a3a2a",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#e8b23a"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/kid2.glb"
+   },
+   "kid3": {
+    "skin": "#efcba8",
+    "hair": {
+     "style": "crop",
+     "color": "#5a3a2a"
+    },
+    "scale": 0.8,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a5a7a",
+     "browColor": "#5a3a2a",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#3a8ac0"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/kid3.glb"
+   },
+   "kid4": {
+    "skin": "#f8dec6",
+    "hair": {
+     "style": "crop",
+     "color": "#5a3a2a"
+    },
+    "scale": 0.8,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a5a7a",
+     "browColor": "#5a3a2a",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#c86ab0"
+     },
+     "legs": {
+      "color": "#4d5566"
+     }
+    },
+    "model": "models/characters/kid4.glb"
+   },
+   "mira": {
+    "skin": "#f6d7bd",
+    "hair": {
+     "style": "crop",
+     "color": "#5a3a2a"
+    },
+    "scale": 0.8,
+    "face": {
+     "eyeStyle": "almond",
+     "eyeColor": "#6a4a2a",
+     "browColor": "#4a3020",
+     "browStyle": "arched"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#f2c84b"
+     },
+     "legs": {
+      "color": "#3f5a9a"
+     }
+    },
+    "model": "models/characters/mira.glb"
+   },
+   "theo": {
+    "skin": "#f1cfae",
+    "hair": {
+     "style": "crop",
+     "color": "#a0522d"
+    },
+    "scale": 0.82,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#4a6a8a",
+     "browColor": "#7a3a1a",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#e0643c"
+     },
+     "legs": {
+      "color": "#7f8aa0"
+     }
+    },
+    "model": "models/characters/theo.glb"
+   },
+   "ada": {
+    "skin": "#f8dcc4",
+    "hair": {
+     "style": "crop",
+     "color": "#e2b866"
+    },
+    "scale": 0.78,
+    "face": {
+     "eyeStyle": "round",
+     "eyeColor": "#5a8a6a",
+     "browColor": "#b08a4a",
+     "browStyle": "thin"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#b79be0"
+     },
+     "legs": {
+      "color": "#3a9a8a"
+     }
+    },
+    "model": "models/characters/ada.glb"
+   },
+   "sam": {
+    "skin": "#efcaa8",
+    "hair": {
+     "style": "crop",
+     "color": "#6a5a4a"
+    },
+    "scale": 1,
+    "face": {
+     "eyeStyle": "small",
+     "eyeColor": "#4a5a6a",
+     "browColor": "#5a4a3a",
+     "browStyle": "thick"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "plain",
+      "color": "#8fb8e0"
+     },
+     "legs": {
+      "color": "#3c4f7a"
+     }
+    },
+    "model": "models/characters/sam.glb"
+   }
+  }
+ },
+ "captions": [
+  {
+   "w": "in",
+   "f": 0
+  },
+  {
+   "w": "this",
+   "f": 4
+  },
+  {
+   "w": "town",
+   "f": 10
+  },
+  {
+   "w": "everybody",
+   "f": 21
+  },
+  {
+   "w": "goes",
+   "f": 26
+  },
+  {
+   "w": "out",
+   "f": 35
+  },
+  {
+   "w": "partying",
+   "f": 43
+  },
+  {
+   "w": "except",
+   "f": 56
+  },
+  {
+   "w": "me",
+   "f": 65
+  },
+  {
+   "w": "huss",
+   "f": 86
+  },
+  {
+   "w": "huss",
+   "f": 98
+  },
+  {
+   "w": "huss",
+   "f": 104
+  },
+  {
+   "w": "huss",
+   "f": 125
+  },
+  {
+   "w": "huss",
+   "f": 136
+  },
+  {
+   "w": "huss",
+   "f": 142
+  },
+  {
+   "w": "that's",
+   "f": 164
+  },
+  {
+   "w": "Dex",
+   "f": 178
+  },
+  {
+   "w": "and",
+   "f": 200
+  },
+  {
+   "w": "nobody",
+   "f": 206
+  },
+  {
+   "w": "in",
+   "f": 212
+  },
+  {
+   "w": "this",
+   "f": 218
+  },
+  {
+   "w": "town",
+   "f": 222
+  },
+  {
+   "w": "has",
+   "f": 229
+  },
+  {
+   "w": "ever",
+   "f": 232
+  },
+  {
+   "w": "seen",
+   "f": 241
+  },
+  {
+   "w": "his",
+   "f": 247
+  },
+  {
+   "w": "face",
+   "f": 251
+  },
+  {
+   "w": "he",
+   "f": 267
+  },
+  {
+   "w": "has",
+   "f": 271
+  },
+  {
+   "w": "worn",
+   "f": 275
+  },
+  {
+   "w": "the",
+   "f": 281
+  },
+  {
+   "w": "same",
+   "f": 286
+  },
+  {
+   "w": "blue",
+   "f": 292
+  },
+  {
+   "w": "mask",
+   "f": 299
+  },
+  {
+   "w": "since",
+   "f": 308
+  },
+  {
+   "w": "kindergarten",
+   "f": 317
+  },
+  {
+   "w": "I",
+   "f": 344
+  },
+  {
+   "w": "sit",
+   "f": 350
+  },
+  {
+   "w": "behind",
+   "f": 357
+  },
+  {
+   "w": "him",
+   "f": 366
+  },
+  {
+   "w": "in",
+   "f": 373
+  },
+  {
+   "w": "math",
+   "f": 375
+  },
+  {
+   "w": "I",
+   "f": 391
+  },
+  {
+   "w": "have",
+   "f": 397
+  },
+  {
+   "w": "never",
+   "f": 400
+  },
+  {
+   "w": "even",
+   "f": 409
+  },
+  {
+   "w": "seen",
+   "f": 417
+  },
+  {
+   "w": "his",
+   "f": 429
+  },
+  {
+   "w": "ears",
+   "f": 437
+  },
+  {
+   "w": "every",
+   "f": 471
+  },
+  {
+   "w": "year",
+   "f": 478
+  },
+  {
+   "w": "his",
+   "f": 487
+  },
+  {
+   "w": "school",
+   "f": 489
+  },
+  {
+   "w": "photo",
+   "f": 496
+  },
+  {
+   "w": "comes",
+   "f": 503
+  },
+  {
+   "w": "back",
+   "f": 509
+  },
+  {
+   "w": "blurry",
+   "f": 516
+  },
+  {
+   "w": "just",
+   "f": 539
+  },
+  {
+   "w": "his",
+   "f": 547
+  },
+  {
+   "w": "then",
+   "f": 575
+  },
+  {
+   "w": "the",
+   "f": 584
+  },
+  {
+   "w": "Debate",
+   "f": 588
+  },
+  {
+   "w": "Guy",
+   "f": 594
+  },
+  {
+   "w": "came",
+   "f": 600
+  },
+  {
+   "w": "to",
+   "f": 607
+  },
+  {
+   "w": "town",
+   "f": 610
+  },
+  {
+   "w": "a",
+   "f": 634
+  },
+  {
+   "w": "folding",
+   "f": 638
+  },
+  {
+   "w": "table",
+   "f": 646
+  },
+  {
+   "w": "two",
+   "f": 677
+  },
+  {
+   "w": "microphones",
+   "f": 682
+  },
+  {
+   "w": "a",
+   "f": 713
+  },
+  {
+   "w": "sign",
+   "f": 718
+  },
+  {
+   "w": "that",
+   "f": 724
+  },
+  {
+   "w": "says",
+   "f": 729
+  },
+  {
+   "w": "prove",
+   "f": 742
+  },
+  {
+   "w": "me",
+   "f": 748
+  },
+  {
+   "w": "wrong",
+   "f": 754
+  },
+  {
+   "w": "he",
+   "f": 766
+  },
+  {
+   "w": "made",
+   "f": 775
+  },
+  {
+   "w": "the",
+   "f": 781
+  },
+  {
+   "w": "mayor",
+   "f": 785
+  },
+  {
+   "w": "cry",
+   "f": 789
+  },
+  {
+   "w": "twice",
+   "f": 812
+  },
+  {
+   "w": "then",
+   "f": 846
+  },
+  {
+   "w": "Dex",
+   "f": 853
+  },
+  {
+   "w": "sat",
+   "f": 861
+  },
+  {
+   "w": "down",
+   "f": 868
+  },
+  {
+   "w": "you",
+   "f": 875
+  },
+  {
+   "w": "don't",
+   "f": 893
+  },
+  {
+   "w": "feel",
+   "f": 897
+  },
+  {
+   "w": "pain",
+   "f": 901
+  },
+  {
+   "w": "probably",
+   "f": 910
+  },
+  {
+   "w": "I",
+   "f": 937
+  },
+  {
+   "w": "don't",
+   "f": 943
+  },
+  {
+   "w": "feel",
+   "f": 950
+  },
+  {
+   "w": "any",
+   "f": 956
+  },
+  {
+   "w": "pain",
+   "f": 961
+  },
+  {
+   "w": "that's",
+   "f": 978
+  },
+  {
+   "w": "actually",
+   "f": 990
+  },
+  {
+   "w": "what",
+   "f": 997
+  },
+  {
+   "w": "they",
+   "f": 1001
+  },
+  {
+   "w": "call",
+   "f": 1004
+  },
+  {
+   "w": "me",
+   "f": 1010
+  },
+  {
+   "w": "in",
+   "f": 1016
+  },
+  {
+   "w": "in",
+   "f": 1022
+  },
+  {
+   "w": "high",
+   "f": 1022
+  },
+  {
+   "w": "school",
+   "f": 1045
+  },
+  {
+   "w": "was",
+   "f": 1055
+  },
+  {
+   "w": "the",
+   "f": 1057
+  },
+  {
+   "w": "no",
+   "f": 1061
+  },
+  {
+   "w": "pain",
+   "f": 1064
+  },
+  {
+   "w": "feeler",
+   "f": 1073
+  },
+  {
+   "w": "Guy",
+   "f": 1091
+  },
+  {
+   "w": "he's",
+   "f": 1124
+  },
+  {
+   "w": "not",
+   "f": 1136
+  },
+  {
+   "w": "lying",
+   "f": 1140
+  },
+  {
+   "w": "dodgeball",
+   "f": 1177
+  },
+  {
+   "w": "to",
+   "f": 1189
+  },
+  {
+   "w": "the",
+   "f": 1193
+  },
+  {
+   "w": "face",
+   "f": 1196
+  },
+  {
+   "w": "he",
+   "f": 1209
+  },
+  {
+   "w": "doesn't",
+   "f": 1212
+  },
+  {
+   "w": "even",
+   "f": 1219
+  },
+  {
+   "w": "blink",
+   "f": 1223
+  },
+  {
+   "w": "okay",
+   "f": 1245
+  },
+  {
+   "w": "but",
+   "f": 1289
+  },
+  {
+   "w": "you",
+   "f": 1301
+  },
+  {
+   "w": "got",
+   "f": 1304
+  },
+  {
+   "w": "to",
+   "f": 1307
+  },
+  {
+   "w": "take",
+   "f": 1309
+  },
+  {
+   "w": "the",
+   "f": 1313
+  },
+  {
+   "w": "mask",
+   "f": 1316
+  },
+  {
+   "w": "off",
+   "f": 1322
+  },
+  {
+   "w": "though",
+   "f": 1330
+  },
+  {
+   "w": "well",
+   "f": 1372
+  },
+  {
+   "w": "I",
+   "f": 1396
+  },
+  {
+   "w": "don't",
+   "f": 1403
+  },
+  {
+   "w": "know",
+   "f": 1407
+  },
+  {
+   "w": "then",
+   "f": 1437
+  },
+  {
+   "w": "I",
+   "f": 1443
+  },
+  {
+   "w": "would",
+   "f": 1448
+  },
+  {
+   "w": "just",
+   "f": 1451
+  },
+  {
+   "w": "mog",
+   "f": 1456
+  },
+  {
+   "w": "you",
+   "f": 1461
+  },
+  {
+   "w": "to",
+   "f": 1466
+  },
+  {
+   "w": "death",
+   "f": 1471
+  },
+  {
+   "w": "so",
+   "f": 1493
+  },
+  {
+   "w": "I",
+   "f": 1506
+  },
+  {
+   "w": "would",
+   "f": 1523
+  },
+  {
+   "w": "probably",
+   "f": 1527
+  },
+  {
+   "w": "mog",
+   "f": 1533
+  },
+  {
+   "w": "you",
+   "f": 1540
+  },
+  {
+   "w": "to",
+   "f": 1543
+  },
+  {
+   "w": "death",
+   "f": 1547
+  },
+  {
+   "w": "if",
+   "f": 1556
+  },
+  {
+   "w": "I",
+   "f": 1567
+  },
+  {
+   "w": "took",
+   "f": 1570
+  },
+  {
+   "w": "the",
+   "f": 1574
+  },
+  {
+   "w": "mask",
+   "f": 1579
+  },
+  {
+   "w": "off",
+   "f": 1586
+  },
+  {
+   "w": "the",
+   "f": 1624
+  },
+  {
+   "w": "Debate",
+   "f": 1636
+  },
+  {
+   "w": "Guy",
+   "f": 1643
+  },
+  {
+   "w": "laughed",
+   "f": 1650
+  },
+  {
+   "w": "and",
+   "f": 1661
+  },
+  {
+   "w": "said",
+   "f": 1667
+  },
+  {
+   "w": "do",
+   "f": 1677
+  },
+  {
+   "w": "it",
+   "f": 1681
+  },
+  {
+   "w": "Dex",
+   "f": 1706
+  },
+  {
+   "w": "sighed",
+   "f": 1710
+  },
+  {
+   "w": "and",
+   "f": 1724
+  },
+  {
+   "w": "pulled",
+   "f": 1733
+  },
+  {
+   "w": "the",
+   "f": 1739
+  },
+  {
+   "w": "mask",
+   "f": 1743
+  },
+  {
+   "w": "down",
+   "f": 1750
+  },
+  {
+   "w": "one",
+   "f": 1757
+  },
+  {
+   "w": "inch",
+   "f": 1785
+  },
+  {
+   "w": "the",
+   "f": 1819
+  },
+  {
+   "w": "Debate",
+   "f": 1822
+  },
+  {
+   "w": "Guy's",
+   "f": 1829
+  },
+  {
+   "w": "sunglasses",
+   "f": 1844
+  },
+  {
+   "w": "cracked",
+   "f": 1853
+  },
+  {
+   "w": "his",
+   "f": 1893
+  },
+  {
+   "w": "microphone",
+   "f": 1897
+  },
+  {
+   "w": "screamed",
+   "f": 1908
+  },
+  {
+   "w": "and",
+   "f": 1922
+  },
+  {
+   "w": "died",
+   "f": 1930
+  },
+  {
+   "w": "every",
+   "f": 1955
+  },
+  {
+   "w": "phone",
+   "f": 1961
+  },
+  {
+   "w": "filming",
+   "f": 1969
+  },
+  {
+   "w": "went",
+   "f": 1976
+  },
+  {
+   "w": "black",
+   "f": 1981
+  },
+  {
+   "w": "at",
+   "f": 1988
+  },
+  {
+   "w": "once",
+   "f": 1993
+  },
+  {
+   "w": "two",
+   "f": 2021
+  },
+  {
+   "w": "inches",
+   "f": 2028
+  },
+  {
+   "w": "and",
+   "f": 2035
+  },
+  {
+   "w": "the",
+   "f": 2043
+  },
+  {
+   "w": "Debate",
+   "f": 2046
+  },
+  {
+   "w": "Guy",
+   "f": 2053
+  },
+  {
+   "w": "was",
+   "f": 2060
+  },
+  {
+   "w": "on",
+   "f": 2064
+  },
+  {
+   "w": "the",
+   "f": 2068
+  },
+  {
+   "w": "ground",
+   "f": 2070
+  },
+  {
+   "w": "whispering",
+   "f": 2085
+  },
+  {
+   "w": "he's",
+   "f": 2104
+  },
+  {
+   "w": "so",
+   "f": 2109
+  },
+  {
+   "w": "handsome",
+   "f": 2112
+  },
+  {
+   "w": "when",
+   "f": 2140
+  },
+  {
+   "w": "did",
+   "f": 2143
+  },
+  {
+   "w": "you",
+   "f": 2147
+  },
+  {
+   "w": "get",
+   "f": 2151
+  },
+  {
+   "w": "so",
+   "f": 2156
+  },
+  {
+   "w": "good",
+   "f": 2162
+  },
+  {
+   "w": "I",
+   "f": 2183
+  },
+  {
+   "w": "told",
+   "f": 2188
+  },
+  {
+   "w": "him",
+   "f": 2192
+  },
+  {
+   "w": "the",
+   "f": 2197
+  },
+  {
+   "w": "truth",
+   "f": 2200
+  },
+  {
+   "w": "while",
+   "f": 2226
+  },
+  {
+   "w": "you",
+   "f": 2230
+  },
+  {
+   "w": "were",
+   "f": 2236
+  },
+  {
+   "w": "out",
+   "f": 2239
+  },
+  {
+   "w": "partying",
+   "f": 2243
+  },
+  {
+   "w": "Dex",
+   "f": 2282
+  },
+  {
+   "w": "pulled",
+   "f": 2296
+  },
+  {
+   "w": "the",
+   "f": 2305
+  },
+  {
+   "w": "mask",
+   "f": 2309
+  },
+  {
+   "w": "back",
+   "f": 2314
+  },
+  {
+   "w": "up",
+   "f": 2321
+  },
+  {
+   "w": "and",
+   "f": 2327
+  },
+  {
+   "w": "walked",
+   "f": 2331
+  },
+  {
+   "w": "home",
+   "f": 2337
+  },
+  {
+   "w": "huss",
+   "f": 2357
+  },
+  {
+   "w": "huss",
+   "f": 2379
+  },
+  {
+   "w": "huss",
+   "f": 2408
+  },
+  {
+   "w": "the",
+   "f": 2436
+  },
+  {
+   "w": "Debate",
+   "f": 2440
+  },
+  {
+   "w": "Guy",
+   "f": 2454
+  },
+  {
+   "w": "left",
+   "f": 2462
+  },
+  {
+   "w": "town",
+   "f": 2467
+  },
+  {
+   "w": "that",
+   "f": 2476
+  },
+  {
+   "w": "night",
+   "f": 2482
+  },
+  {
+   "w": "his",
+   "f": 2498
+  },
+  {
+   "w": "new",
+   "f": 2504
+  },
+  {
+   "w": "sign",
+   "f": 2509
+  },
+  {
+   "w": "says",
+   "f": 2515
+  },
+  {
+   "w": "prove",
+   "f": 2528
+  },
+  {
+   "w": "me",
+   "f": 2532
+  },
+  {
+   "w": "wrong",
+   "f": 2537
+  },
+  {
+   "w": "unless",
+   "f": 2546
+  },
+  {
+   "w": "you're",
+   "f": 2568
+  },
+  {
+   "w": "wearing",
+   "f": 2573
+  },
+  {
+   "w": "a",
+   "f": 2579
+  },
+  {
+   "w": "mask",
+   "f": 2584
+  },
+  {
+   "w": "now",
+   "f": 2609
+  },
+  {
+   "w": "I",
+   "f": 2622
+  },
+  {
+   "w": "get",
+   "f": 2627
+  },
+  {
+   "w": "it",
+   "f": 2632
+  },
+  {
+   "w": "the",
+   "f": 2645
+  },
+  {
+   "w": "mask",
+   "f": 2648
+  },
+  {
+   "w": "was",
+   "f": 2655
+  },
+  {
+   "w": "never",
+   "f": 2659
+  },
+  {
+   "w": "there",
+   "f": 2665
+  },
+  {
+   "w": "to",
+   "f": 2671
+  },
+  {
+   "w": "protect",
+   "f": 2675
+  },
+  {
+   "w": "Dex",
+   "f": 2683
+  },
+  {
+   "w": "it's",
+   "f": 2704
+  },
+  {
+   "w": "there",
+   "f": 2711
+  },
+  {
+   "w": "to",
+   "f": 2719
+  },
+  {
+   "w": "protect",
+   "f": 2728
+  },
+  {
+   "w": "us",
+   "f": 2735
+  },
+  {
+   "w": "tomorrow",
+   "f": 2757
+  },
+  {
+   "w": "is",
+   "f": 2768
+  },
+  {
+   "w": "picture",
+   "f": 2777
+  },
+  {
+   "w": "day",
+   "f": 2782
+  },
+  {
+   "w": "and",
+   "f": 2807
+  },
+  {
+   "w": "the",
+   "f": 2814
+  },
+  {
+   "w": "new",
+   "f": 2817
+  },
+  {
+   "w": "photographer",
+   "f": 2822
+  },
+  {
+   "w": "just",
+   "f": 2833
+  },
+  {
+   "w": "said",
+   "f": 2842
+  },
+  {
+   "w": "no",
+   "f": 2857
+  },
+  {
+   "w": "masks",
+   "f": 2861
+  }
+ ],
+ "audio": "audio/mask-off.wav"
+}

@@ -1,0 +1,87 @@
+[1/17] That's Dex.
+[2026-12-09 18:16:12.551] [ctranslate2] [thread 868794] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+    seed 4242: heard 'right thats dex'
+    seed 4243: heard 'alright thats decked'
+[1/17] And nobody in this town has ever seen his face.
+[2/17] He has worn the same blue mask since kindergarten.
+[2/17] I sit behind him in math.
+[2/17] I have never even seen his ears.
+[3/17] Every year, his school photo comes back blurry.
+[3/17] Just his.
+    seed 4242: heard 'right just his'
+    seed 4243: heard 'i just is'
+    seed 4244: heard 'that just hits'
+    seed 4245: heard 'right just his'
+    seed 4246: heard 'right just hit'
+    seed 4247: heard 'right just his'
+[4/17] Then the Debate Guy came to town.
+[4/17] A folding table.
+[4/17] Two microphones.
+    seed 4242: heard 'night two microphones'
+    seed 4243: heard 'night two microphones'
+[4/17] A sign that says, "Prove me wrong."
+    seed 4242: heard 'right a sign that says prove me wrong'
+    seed 4243: heard 'right a sign that says prove me wrong'
+[5/17] He made the mayor cry.
+[5/17] Twice.
+    seed 4242: heard 'night twice'
+    seed 4243: heard 'night twice'
+    seed 4244: heard 'and twice'
+    seed 4245: heard 'night twice'
+    seed 4246: heard 'night twice'
+    seed 4247: heard 'night twice'
+[6/17] Then Dex sat down.
+    seed 4242: heard 'uh then deck sat down'
+    seed 4243: heard 'right then dex sat down'
+[7/17] He's not lying.
+[7/17] Dodgeball to the face?
+    seed 4242: heard 'alright dodgeball to the face'
+    seed 4243: heard 'hey dodgeball to the face'
+[7/17] He doesn't even blink.
+[8/17] The Debate Guy laughed and said, "Do it."
+[9/17] Dex sighed.
+    seed 4242: heard 'night next side'
+    seed 4243: heard 'dexside'
+    seed 4244: heard 'next slide'
+    seed 4245: heard 'night deck side'
+    seed 4246: heard 'right dex side'
+    seed 4247: heard 'night dex side'
+[9/17] And pulled the mask down.
+[9/17] One inch.
+    seed 4242: heard 'alright one inch'
+    seed 4243: heard 'hi one inch'
+[10/17] The Debate Guy's sunglasses cracked.
+    seed 4242: heard 'if the debate guys sunglasses cracked'
+[11/17] His microphone screamed and died.
+    seed 4242: heard 'like his microphone screamed and died'
+    seed 4243: heard 'his microphone screened and died'
+[12/17] Every phone filming went black at once.
+[13/17] Two inches, and the Debate Guy was on the ground, whispering, "He's so handsome."
+[14/17] Dex pulled the mask back up and walked home.
+[14/17] Huss.
+    seed 4242: heard 'night huss'
+[14/17] Huss.
+    seed 4242: heard 'night huss'
+[14/17] Huss.
+    seed 4242: heard 'night huss'
+[15/17] The Debate Guy left town that night.
+[15/17] His new sign says, "Prove me wrong.
+    seed 4242: heard 'like his new sign says prove me wrong'
+    seed 4243: heard 'right his new sign says prove me wrong'
+[15/17] Unless you're wearing a mask."
+[16/17] Now I get it.
+    seed 4242: heard 'like now i get it'
+    seed 4243: heard 'right now i get it'
+    seed 4244: heard 'no i get it'
+    seed 4245: heard 'like now i get it'
+    seed 4246: heard 'alright now i get it'
+    seed 4247: heard 'right now i get it'
+[16/17] The mask was never there to protect Dex.
+    seed 4242: heard 'the mask was never there to protect us'
+    seed 4243: heard 'right the mask was never there to protect x'
+[16/17] It's there to protect us.
+    seed 4242: heard 'right its there to protect us'
+[17/17] Tomorrow is picture day.
+    seed 4242: heard 'night tomorrow is picture day'
+[17/17] And the new photographer just said, "No masks."
+wrote narration_raw.wav: 70.9 s, 37 sentences

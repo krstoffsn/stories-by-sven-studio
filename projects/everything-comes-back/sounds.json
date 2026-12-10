@@ -1,0 +1,324 @@
+[
+ {
+  "t": 0,
+  "type": "transition"
+ },
+ {
+  "t": 1.7,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 6.116666666666666,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 6.266666666666667,
+  "type": "pop_b"
+ },
+ {
+  "t": 6.933333333333334,
+  "type": "pop_c"
+ },
+ {
+  "t": 7.7,
+  "type": "pop_soft"
+ },
+ {
+  "t": 9.3,
+  "type": "bell_pop"
+ },
+ {
+  "t": 13.7,
+  "type": "transition"
+ },
+ {
+  "t": 13.7,
+  "type": "riser_fear",
+  "dur": 4,
+  "gain": -6
+ },
+ {
+  "t": 17.466666666666665,
+  "type": "click"
+ },
+ {
+  "t": 18.083333333333336,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 18.433333333333334,
+  "type": "pop_b"
+ },
+ {
+  "t": 23.533333333333335,
+  "type": "transition"
+ },
+ {
+  "t": 26.433333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 28.333333333333332,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 30.433333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 33,
+  "type": "transition"
+ },
+ {
+  "t": 34.733333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 37.233333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 40.53333333333333,
+  "type": "riser_fear",
+  "dur": 3,
+  "gain": -4
+ },
+ {
+  "t": 42.5,
+  "type": "transition"
+ },
+ {
+  "t": 45.13333333333333,
+  "type": "pop_c"
+ },
+ {
+  "t": 48.36666666666667,
+  "type": "click"
+ },
+ {
+  "t": 49.766666666666666,
+  "type": "transition"
+ },
+ {
+  "t": 51.233333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 53.03333333333333,
+  "type": "click"
+ },
+ {
+  "t": 53.983333333333334,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 54.13333333333333,
+  "type": "transition"
+ },
+ {
+  "t": 54.93333333333333,
+  "type": "transition"
+ },
+ {
+  "t": 58.28333333333333,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 60.93333333333333,
+  "type": "transition"
+ },
+ {
+  "t": 63.166666666666664,
+  "type": "riser",
+  "gain": -4
+ },
+ {
+  "t": 64.33333333333333,
+  "type": "bell_pop"
+ },
+ {
+  "t": 67.93333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 69.6,
+  "type": "pop_soft"
+ },
+ {
+  "t": 71.1,
+  "type": "transition"
+ },
+ {
+  "t": 72.53333333333333,
+  "type": "pop_b"
+ },
+ {
+  "t": 74.46666666666667,
+  "type": "transition"
+ },
+ {
+  "t": 75.16666666666667,
+  "type": "click"
+ },
+ {
+  "t": 76.1,
+  "type": "transition"
+ },
+ {
+  "t": 77.3,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 79.46666666666667,
+  "type": "camera_shutter"
+ },
+ {
+  "t": 80.36666666666667,
+  "type": "riser_burst",
+  "gain": -4
+ },
+ {
+  "t": 80.46666666666667,
+  "type": "transition"
+ },
+ {
+  "t": 81.81666666666666,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 82.4,
+  "type": "bell_pop"
+ },
+ {
+  "t": 82.61666666666666,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 82.76666666666667,
+  "type": "pop_b"
+ },
+ {
+  "t": 83.93333333333334,
+  "type": "pop_c"
+ },
+ {
+  "t": 84.63333333333334,
+  "type": "pop_soft"
+ },
+ {
+  "t": 85.33333333333333,
+  "type": "crowd_cheer",
+  "gain": -8
+ },
+ {
+  "t": 86.13333333333334,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 86.76666666666667,
+  "type": "transition"
+ },
+ {
+  "t": 86.9,
+  "type": "click"
+ },
+ {
+  "t": 87.73333333333333,
+  "type": "transition"
+ },
+ {
+  "t": 87.73333333333333,
+  "type": "riser_fear",
+  "dur": 5,
+  "gain": -3
+ },
+ {
+  "t": 88.9,
+  "type": "creak",
+  "gain": -4
+ },
+ {
+  "t": 91.63333333333334,
+  "type": "riser",
+  "gain": -3
+ },
+ {
+  "t": 93.48333333333333,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 93.63333333333334,
+  "type": "camera_shutter"
+ },
+ {
+  "t": 94.4,
+  "type": "transition"
+ },
+ {
+  "t": 97.83333333333333,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 98.43333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 99.66666666666667,
+  "type": "transition"
+ },
+ {
+  "t": 100.36666666666666,
+  "type": "clock_tick",
+  "dur": 2,
+  "gain": -6
+ },
+ {
+  "t": 102.56666666666666,
+  "type": "transition"
+ },
+ {
+  "t": 103.46666666666667,
+  "type": "clock_tick",
+  "dur": 2.2,
+  "gain": -6
+ },
+ {
+  "t": 106.93333333333334,
+  "type": "transition"
+ },
+ {
+  "t": 108.03333333333333,
+  "type": "transition"
+ },
+ {
+  "t": 109.26666666666667,
+  "type": "transition"
+ },
+ {
+  "t": 111.33333333333333,
+  "type": "transition"
+ },
+ {
+  "t": 111.33333333333333,
+  "type": "riser_fear",
+  "dur": 4,
+  "gain": -3
+ },
+ {
+  "t": 114.03333333333333,
+  "type": "bell_pop"
+ },
+ {
+  "t": 114.53333333333333,
+  "type": "riser_burst",
+  "gain": -2
+ },
+ {
+  "t": 115.1,
+  "type": "transition"
+ },
+ {
+  "t": 116.4,
+  "type": "camera_shutter"
+ }
+]

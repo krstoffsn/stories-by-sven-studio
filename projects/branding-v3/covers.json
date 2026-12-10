@@ -1,0 +1,87 @@
+{
+ "dinner-wishes": {
+  "lines": [
+   "IT COMES",
+   "TRUE"
+  ],
+  "top": 110,
+  "frame": 2025
+ },
+ "hair-promise": {
+  "lines": [
+   "LIARS",
+   "GO WHITE"
+  ],
+  "top": 110
+ },
+ "hair-promise-suburb": {
+  "lines": [
+   "TRUST",
+   "HIM?"
+  ],
+  "top": 110,
+  "shift": 200
+ },
+ "everything-comes-back": {
+  "lines": [
+   "WHO",
+   "BRINGS IT?"
+  ],
+  "top": 110
+ },
+ "left-behind": {
+  "lines": [
+   "COPIES",
+   "NEVER EAT"
+  ],
+  "top": 110
+ },
+ "love-counter": {
+  "lines": [
+   "HE'S A",
+   "ZERO"
+  ],
+  "top": 110,
+  "shift": 380
+ },
+ "lie-glow": {
+  "lines": [
+   "EVERY LIE",
+   "SHOWS"
+  ],
+  "top": 110,
+  "shift": 330,
+  "grad": "red"
+ },
+ "say-it-small": {
+  "lines": [
+   "WHOSE",
+   "FEAR?"
+  ],
+  "top": 120
+ },
+ "paper-birds": {
+  "lines": [
+   "IN YOUR",
+   "VOICE"
+  ],
+  "top": 150
+ },
+ "golden-mic": {
+  "lines": [
+   "HIS WORDS",
+   "= LAW"
+  ],
+  "top": 110,
+  "frame": 63
+ },
+ "grey-summer": {
+  "lines": [
+   "STUCK",
+   "ALL SUMMER?"
+  ],
+  "top": 110,
+  "frame": 38,
+  "project": "grey-summer-fast"
+ }
+}

@@ -1,0 +1,91 @@
+[1/33] In this town, if you lose a game, you turn grey until you win one.
+[2/33] I've been grey since Tuesday.
+[3/33] Vance has never lost a game.
+[3/33] Not tag, not checkers, not even rock paper scissors.
+[4/33] He always smells a little like the art room.
+[4/33] Nobody knows why.
+[5/33] Being grey isn't the worst thing.
+[5/33] Food tastes like cardboard.
+[5/33] Dogs stop wagging at you.
+[5/33] Your own mom walks right past you at the supermarket.
+[6/33] And no, you can't cheat your way back.
+[6/33] The colour always knows.
+[6/33] A cheated win doesn't count.
+[7/33] My mom has never been grey.
+[7/33] She's never lost a game of cards in her life.
+[7/33] She just never lets anyone else shuffle.
+[8/33] On Tuesday, Vance raced me to the corner shop.
+[8/33] Halfway there, he stuck out his foot.
+[9/33] I hit the sidewalk.
+[9/33] Fwip.
+[9/33] The colour drained right out of me, starting with my shoes.
+[10/33] He cheated.
+[10/33] Everybody saw it.
+[10/33] His win didn't count.
+[10/33] My loss counted just fine.
+[11/33] He calls me Grey Jay now.
+[11/33] Then he made a new rule.
+[11/33] Every grey kid has to carry his backpack.
+[11/33] By Thursday, there were nine of us carrying one backpack.
+[12/33] Pia was the last colourful kid in our class.
+[12/33] Vance hates her more than anyone.
+[12/33] Nobody knows why that either.
+[13/33] On Wednesday, it poured.
+[13/33] Vance didn't come to school.
+[13/33] He never comes when it rains.
+[14/33] And the art room ran out of peach paint again.
+[14/33] Third time this month.
+[15/33] Then came the bad news.
+[15/33] Whoever is grey on the last day of school stays grey all summer.
+[16/33] The last day was Friday.
+[16/33] The last game of the year is the staring contest, in the park, in front of everybody.
+[17/33] I signed up against Vance.
+[17/33] Pia said I was crazy.
+[17/33] She was right.
+[18/33] Vance doesn't need to cheat at staring.
+[18/33] Nobody has ever seen him blink.
+[19/33] Ten seconds.
+[19/33] Thirty.
+[19/33] My eyes were burning.
+[19/33] A grey tear ran down my cheek.
+[20/33] Vance leaned in and whispered, "Enjoy your grey summer."
+[21/33] Then thunder.
+[21/33] One fat raindrop landed right on his forehead.
+[22/33] And his face started to run.
+[23/33] Peach paint dripped off his chin.
+[23/33] Underneath, he was grey.
+[23/33] Greyer than any of us.
+[24/33] Pia gasped.
+[24/33] "Second grade."
+[25/33] Second grade.
+[25/33] The spelling bee.
+[25/33] Vance lost the final to Pia.
+[25/33] He has cheated at every game since, and not one of those wins ever counted.
+[26/33] He was so busy wiping his face that he blinked.
+[27/33] I didn't.
+[28/33] The colour came back in a rush, socks first.
+[29/33] All nine of us put down his backpack at the same time.
+[30/33] Vance plays fair now.
+[30/33] He loses a lot.
+[30/33] He's getting better at it.
+[31/33] Now, when it rains, I watch who runs inside.
+[32/33] Last night, it poured.
+[32/33] Mom ran.
+[33/33] And behind her ear, there was a little patch of grey.
+wrote projects/grey-summer/audio/narration_raw.wav: 172.4 s, 74 sentences
+[2026-12-08 15:52:08.237] [ctranslate2] [thread 385893] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+459 script words, 497 heard, 6 interpolated: Fwip., staring., grey., Greyer, grade.", grade.; speech ends at 172.38 s
+typical pause was 0.64 s, scaled by 0.34; 64 pauses shortened, 10.9 s removed; 172.4 s -> 161.4 s
+loudest sample inside any removed stretch: -64.3 dBFS (speech is about -20)
+[2026-12-08 15:52:50.944] [ctranslate2] [thread 386411] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+459 script words, 459 heard, 1 interpolated: Fwip.; speech ends at 161.44 s
+voice-over: 459 words, speech 0.00 to 161.44 s (161.4 s)
+  ok   pace                       171 words/min (target 188)
+  ok   pauses (median)            0.47 s over 80 pauses (target 0.36)
+  ok   long gaps (> 0.9 s)        1: [(16.8, 'class.', 'Vance')]
+  ok   silence before first word  0.00 s
+  ok   speech level               -20.6 dBFS median
+  ok   peak / clipping            peak -1.5 dBFS, 0.000 % clipped samples
+  ok   background noise           -47.7 dBFS (speech is 27 dB above it)
+long gaps are fine where a sound word (shown, not spoken) is planned; otherwise they slow the video down.
+RESULT: no problems found

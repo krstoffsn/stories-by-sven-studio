@@ -1,0 +1,572 @@
+[
+ {
+  "n": 1,
+  "id": "001_L1",
+  "t": 0,
+  "dur": 1.67,
+  "line": "In this town, your head glows red",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 2,
+  "id": "002_L1",
+  "t": 1.67,
+  "dur": 0.87,
+  "line": "every time you lie,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 3,
+  "id": "003_L1",
+  "t": 2.53,
+  "dur": 1.5,
+  "line": "and everyone can see it.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 4,
+  "id": "004_L2",
+  "t": 4.03,
+  "dur": 1.57,
+  "line": "You see, my mom has never",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 5,
+  "id": "005_L2",
+  "t": 5.6,
+  "dur": 1.67,
+  "line": "glowed. Not once.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 40 %"
+ },
+ {
+  "n": 6,
+  "id": "006_L3",
+  "t": 7.27,
+  "dur": 0.97,
+  "line": "It's just me and her,",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 7,
+  "id": "007_L3",
+  "t": 8.23,
+  "dur": 1.4,
+  "line": "and she works two jobs.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 8,
+  "id": "008_L4",
+  "t": 9.63,
+  "dur": 2.23,
+  "line": "When Jace swears his dog ate his homework,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 9,
+  "id": "009_L4",
+  "t": 11.87,
+  "dur": 2.6,
+  "line": "the whole class points at his head and laughs.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 10,
+  "id": "010_L4",
+  "t": 14.47,
+  "dur": 1.93,
+  "line": "So I laugh too.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 11,
+  "id": "011_L5",
+  "t": 16.4,
+  "dur": 1.8,
+  "line": "In art, Ms. Park asked why I",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 12,
+  "id": "012_L5",
+  "t": 18.2,
+  "dur": 1.67,
+  "line": "painted my red apple brown.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 13,
+  "id": "013_L6",
+  "t": 19.87,
+  "dur": 1,
+  "line": "At dinner, Mom always",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 14,
+  "id": "014_L6",
+  "t": 20.87,
+  "dur": 1.83,
+  "line": "says, \"I already ate,\"",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 15,
+  "id": "015_L6",
+  "t": 22.7,
+  "dur": 1.57,
+  "line": "and slides her plate to me.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 16,
+  "id": "016_L7",
+  "t": 24.27,
+  "dur": 1.27,
+  "line": "When I ask if she's tired,",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 17,
+  "id": "017_L7",
+  "t": 25.53,
+  "dur": 2.13,
+  "line": "she says, \"Not even a little.\"",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 18,
+  "id": "018_L8",
+  "t": 27.67,
+  "dur": 0.87,
+  "line": "And at pickup,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 19,
+  "id": "019_L8",
+  "t": 28.53,
+  "dur": 1.43,
+  "line": "the other moms stare at her head",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 20,
+  "id": "020_L8",
+  "t": 29.97,
+  "dur": 1.3,
+  "line": "and go quiet.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 21,
+  "id": "021_L9",
+  "t": 31.27,
+  "dur": 1.47,
+  "line": "I figured they were jealous.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 22,
+  "id": "022_L9",
+  "t": 32.73,
+  "dur": 2.33,
+  "line": "My mom was the most honest person in town.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 23,
+  "id": "023_L10",
+  "t": 35.07,
+  "dur": 1.8,
+  "line": "Then came the school eye test.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 24,
+  "id": "024_L11",
+  "t": 36.87,
+  "dur": 2.77,
+  "line": "The nurse held up a card of colored dots and frowned.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 25,
+  "id": "025_L11",
+  "t": 39.63,
+  "dur": 0.9,
+  "line": "\"You can't see red,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 26,
+  "id": "026_L11",
+  "t": 40.53,
+  "dur": 0.8,
+  "line": "can you?\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 27,
+  "id": "027_L12",
+  "t": 41.33,
+  "dur": 1.67,
+  "line": "She let me try special glasses.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 28,
+  "id": "028_L13",
+  "t": 43,
+  "dur": 2.2,
+  "line": "The world exploded into color.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 29,
+  "id": "029_L13",
+  "t": 45.2,
+  "dur": 1.87,
+  "line": "Stop signs. Apples.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide"
+ },
+ {
+  "n": 30,
+  "id": "030_L13",
+  "t": 47.07,
+  "dur": 2.43,
+  "line": "Jace's head, still glowing from lunch.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, whip-in, push-in 43 %"
+ },
+ {
+  "n": 31,
+  "id": "031_L14",
+  "t": 49.5,
+  "dur": 1.57,
+  "line": "I ran home to show Mom.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 32,
+  "id": "032_L15",
+  "t": 51.07,
+  "dur": 1.6,
+  "line": "She opened the door and smiled.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 33,
+  "id": "033_L15",
+  "t": 52.67,
+  "dur": 1.5,
+  "line": "\"I already ate, sweetie.\"",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 40 %"
+ },
+ {
+  "n": 34,
+  "id": "034_L16",
+  "t": 54.17,
+  "dur": 0.5,
+  "line": "Her head was",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 35,
+  "id": "035_L16",
+  "t": 54.67,
+  "dur": 0.77,
+  "line": "blazing red.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 36,
+  "id": "036_L17",
+  "t": 55.43,
+  "dur": 1.83,
+  "line": "It always had been.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 37,
+  "id": "037_L18",
+  "t": 57.27,
+  "dur": 1.7,
+  "line": "\"I'm not tired.\" Red.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 38,
+  "id": "038_L18",
+  "t": 58.97,
+  "dur": 1.87,
+  "line": "\"We're fine.\" Red.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 39,
+  "id": "039_L18",
+  "t": 60.83,
+  "dur": 2.1,
+  "line": "\"I don't even like cake.\" Red.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 40,
+  "id": "040_L19",
+  "t": 62.93,
+  "dur": 1.2,
+  "line": "Everyone could see it.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 41,
+  "id": "041_L19",
+  "t": 64.13,
+  "dur": 1.23,
+  "line": "Everyone but me.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 42,
+  "id": "042_L20",
+  "t": 65.37,
+  "dur": 2.5,
+  "line": "My mom wasn't the most honest person in town.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 43,
+  "id": "043_L20",
+  "t": 67.87,
+  "dur": 1.87,
+  "line": "She was the biggest liar in it.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 44,
+  "id": "044_L21",
+  "t": 69.73,
+  "dur": 2.03,
+  "line": "And every single lie was for me.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 45,
+  "id": "045_L22",
+  "t": 71.77,
+  "dur": 1.9,
+  "line": "That's why the other moms went quiet.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 46,
+  "id": "046_L22",
+  "t": 73.67,
+  "dur": 0.83,
+  "line": "They knew.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 47,
+  "id": "047_L23",
+  "t": 74.5,
+  "dur": 1.33,
+  "line": "I hugged her and said,",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 48,
+  "id": "048_L23",
+  "t": 75.83,
+  "dur": 2.3,
+  "line": "\"I saw it, Mom. All of it.\"",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 31 %"
+ },
+ {
+  "n": 49,
+  "id": "049_L24",
+  "t": 78.13,
+  "dur": 2.83,
+  "line": "She started crying. \"I'm sorry, Rory.\"",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 50,
+  "id": "050_L24",
+  "t": 80.97,
+  "dur": 1.27,
+  "line": "Her head stayed dark.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 51,
+  "id": "051_L25",
+  "t": 82.23,
+  "dur": 1.33,
+  "line": "Now we split every dinner.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 52,
+  "id": "052_L25",
+  "t": 83.57,
+  "dur": 2.03,
+  "line": "Half for her, half for me.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 53,
+  "id": "053_L26",
+  "t": 85.6,
+  "dur": 0.73,
+  "line": "But tonight, the",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "wide, push-in 30 %"
+ },
+ {
+  "n": 54,
+  "id": "054_L26",
+  "t": 86.33,
+  "dur": 0.9,
+  "line": "doctor called.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 55,
+  "id": "055_L27",
+  "t": 87.23,
+  "dur": 0.77,
+  "line": "Mom hung up,",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 56,
+  "id": "056_L27",
+  "t": 88,
+  "dur": 2.27,
+  "line": "smiled and said, \"It's nothing, sweetie.\"",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 57,
+  "id": "057_L28",
+  "t": 90.27,
+  "dur": 3.3,
+  "line": "Her head has never glowed this bright.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 30 %"
+ }
+]

@@ -1,0 +1,43 @@
+{
+ "sven": {
+  "skin": "#f4cfae",
+  "hair": {
+   "style": "fauxhawk",
+   "color": "#16181e",
+   "accent": "#2f8cff"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "zipJacket",
+    "color": "#0b0c10",
+    "inner": "#f2f4f8",
+    "trim": "#2f8cff"
+   },
+   "legs": {
+    "color": "#1a1c22",
+    "style": "joggers",
+    "shoes": "#f2f4f8",
+    "shoeStyle": "sneaker",
+    "accent": "#2f8cff"
+   }
+  },
+  "extras": [
+   {
+    "kind": "headphones",
+    "color": "#f2f4f8",
+    "color2": "#2f8cff"
+   }
+  ],
+  "features": [
+   "freckles"
+  ],
+  "featureColor": "#d89068",
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#2fa4ff",
+   "browColor": "#16181e",
+   "browStyle": "thick"
+  },
+  "scale": 0.84
+ }
+}

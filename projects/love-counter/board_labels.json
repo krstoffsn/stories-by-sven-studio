@@ -1,0 +1,622 @@
+[
+ {
+  "n": 1,
+  "id": "001_L1",
+  "t": 0,
+  "dur": 1.07,
+  "line": "In this town, a",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 2,
+  "id": "002_L1",
+  "t": 1.07,
+  "dur": 2.67,
+  "line": "number over your head shows how many people love you,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, pull-back x1.3"
+ },
+ {
+  "n": 3,
+  "id": "003_L1",
+  "t": 3.73,
+  "dur": 1.63,
+  "line": "and everyone can see it.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, whip-in, push-in 40 %"
+ },
+ {
+  "n": 4,
+  "id": "004_L2",
+  "t": 5.37,
+  "dur": 1.47,
+  "line": "You see, mine has been zero",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, whip-in, push-in 47 %"
+ },
+ {
+  "n": 5,
+  "id": "005_L2",
+  "t": 6.83,
+  "dur": 1.3,
+  "line": "my whole life.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 6,
+  "id": "006_L3",
+  "t": 8.13,
+  "dur": 1.47,
+  "line": "Zeros are bad luck, so",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 7,
+  "id": "007_L3",
+  "t": 9.6,
+  "dur": 2.17,
+  "line": "kids change seats when I sit down.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 8,
+  "id": "008_L4",
+  "t": 11.77,
+  "dur": 1.8,
+  "line": "I'm Theo. I'm twelve, and",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 9,
+  "id": "009_L4",
+  "t": 13.57,
+  "dur": 1.47,
+  "line": "it's just me and Mom.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 10,
+  "id": "010_L5",
+  "t": 15.03,
+  "dur": 3.5,
+  "line": "Mom works double shifts but still packs my lunch every day.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 11,
+  "id": "011_L5",
+  "t": 18.53,
+  "dur": 1.67,
+  "line": "Her number has always been one.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 12,
+  "id": "012_L5",
+  "t": 20.2,
+  "dur": 1.53,
+  "line": "I figured that one was me.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 13,
+  "id": "013_L6",
+  "t": 21.73,
+  "dur": 3,
+  "line": "Then there's Brock, the meanest kid in school.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 14,
+  "id": "014_L6",
+  "t": 24.73,
+  "dur": 1.43,
+  "line": "He has forty-two.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 15,
+  "id": "015_L7",
+  "t": 26.17,
+  "dur": 0.6,
+  "line": "He knocks my",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 16,
+  "id": "016_L7",
+  "t": 26.77,
+  "dur": 1.17,
+  "line": "tray over every Monday.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 17,
+  "id": "017_L8",
+  "t": 27.93,
+  "dur": 2,
+  "line": "But every Friday at pickup, I",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 18,
+  "id": "018_L8",
+  "t": 29.93,
+  "dur": 3.4,
+  "line": "see him tying his little cousins' shoes, one by one.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 19,
+  "id": "019_L9",
+  "t": 33.33,
+  "dur": 2.77,
+  "line": "And Nia, the only kid who ever sat with me,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 20,
+  "id": "020_L9",
+  "t": 36.1,
+  "dur": 3.3,
+  "line": "still writes me every week since she moved away.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 21,
+  "id": "021_L10",
+  "t": 39.4,
+  "dur": 2.47,
+  "line": "I keep her letters in a shoebox under my bed.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 22,
+  "id": "022_L10",
+  "t": 41.87,
+  "dur": 1.17,
+  "line": "I never write back.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 23,
+  "id": "023_L11",
+  "t": 43.03,
+  "dur": 1.9,
+  "line": "I tried everything to get a one.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 24,
+  "id": "024_L12",
+  "t": 44.93,
+  "dur": 1.9,
+  "line": "I baked cookies for the whole class.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 25,
+  "id": "025_L12",
+  "t": 46.83,
+  "dur": 2.07,
+  "line": "I even gave Brock my lunch money.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 26,
+  "id": "026_L13",
+  "t": 48.9,
+  "dur": 3.27,
+  "line": "He laughed. \"Zeros can't buy love.\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 27,
+  "id": "027_L14",
+  "t": 52.17,
+  "dur": 1.2,
+  "line": "Still zero.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, pull-back x1.4, rising"
+ },
+ {
+  "n": 28,
+  "id": "028_L15",
+  "t": 53.37,
+  "dur": 2.1,
+  "line": "Then Nia's letters stopped coming.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 29,
+  "id": "029_L16",
+  "t": 55.47,
+  "dur": 1,
+  "line": "One week.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 30,
+  "id": "030_L16",
+  "t": 56.47,
+  "dur": 1,
+  "line": "Two weeks.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 31,
+  "id": "031_L16",
+  "t": 57.47,
+  "dur": 1.27,
+  "line": "A month.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 32,
+  "id": "032_L17",
+  "t": 58.73,
+  "dur": 1.83,
+  "line": "That night, I opened the shoebox",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 33,
+  "id": "033_L17",
+  "t": 60.57,
+  "dur": 1.6,
+  "line": "and read every single one.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 34,
+  "id": "034_L18",
+  "t": 62.17,
+  "dur": 1.1,
+  "line": "The last one said,",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 35,
+  "id": "035_L18",
+  "t": 63.27,
+  "dur": 1.37,
+  "line": "\"I'll stop writing now. I",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 36,
+  "id": "036_L18",
+  "t": 64.63,
+  "dur": 1.37,
+  "line": "don't want to bother you.\"",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 42 %"
+ },
+ {
+  "n": 37,
+  "id": "037_L19",
+  "t": 66,
+  "dur": 3,
+  "line": "So I finally wrote back. Three pages.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 38,
+  "id": "038_L19",
+  "t": 69,
+  "dur": 2.03,
+  "line": "I told her she was my best friend.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 39,
+  "id": "039_L20",
+  "t": 71.03,
+  "dur": 1.17,
+  "line": "It was pouring.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 40,
+  "id": "040_L20",
+  "t": 72.2,
+  "dur": 1.7,
+  "line": "I ran to the mailbox anyway.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 41,
+  "id": "041_L21",
+  "t": 73.9,
+  "dur": 2.23,
+  "line": "The second the letter dropped in, my head",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 42,
+  "id": "042_L21",
+  "t": 76.13,
+  "dur": 0.8,
+  "line": "lit up.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 43,
+  "id": "043_L22",
+  "t": 76.93,
+  "dur": 0.67,
+  "line": "One.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, pull-back x1.5"
+ },
+ {
+  "n": 44,
+  "id": "044_L23",
+  "t": 77.6,
+  "dur": 2.13,
+  "line": "Nia hadn't changed. I had.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 45,
+  "id": "045_L24",
+  "t": 79.73,
+  "dur": 2.3,
+  "line": "The number was never counting who loves you.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 46,
+  "id": "046_L24",
+  "t": 82.03,
+  "dur": 1.57,
+  "line": "It counts who you love.",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "close-up, push-in 37 %"
+ },
+ {
+  "n": 47,
+  "id": "047_L25",
+  "t": 83.6,
+  "dur": 2.07,
+  "line": "That's why Brock has forty-two. He",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 48,
+  "id": "048_L25",
+  "t": 85.67,
+  "dur": 2.03,
+  "line": "loves every one of those cousins.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 49,
+  "id": "049_L26",
+  "t": 87.7,
+  "dur": 1.93,
+  "line": "That's why I was zero. I",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 50,
+  "id": "050_L26",
+  "t": 89.63,
+  "dur": 1.4,
+  "line": "never let anyone in.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 51,
+  "id": "051_L26",
+  "t": 91.03,
+  "dur": 0.9,
+  "line": "Not even Nia.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 52,
+  "id": "052_L27",
+  "t": 91.93,
+  "dur": 3,
+  "line": "And Mom's one has always been me.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 53,
+  "id": "053_L28",
+  "t": 94.93,
+  "dur": 1.2,
+  "line": "I ran home soaking wet and",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 54,
+  "id": "054_L28",
+  "t": 96.13,
+  "dur": 0.67,
+  "line": "hugged her so",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, whip-in, push-in 37 %"
+ },
+ {
+  "n": 55,
+  "id": "055_L28",
+  "t": 96.8,
+  "dur": 1.63,
+  "line": "hard she dropped the groceries.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 56,
+  "id": "056_L29",
+  "t": 98.43,
+  "dur": 2.3,
+  "line": "She looked at my head and started crying.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 57,
+  "id": "057_L30",
+  "t": 100.73,
+  "dur": 0.63,
+  "line": "Two.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 58,
+  "id": "058_L31",
+  "t": 101.37,
+  "dur": 0.6,
+  "line": "Now I write to",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 59,
+  "id": "059_L31",
+  "t": 101.97,
+  "dur": 1.2,
+  "line": "Nia every Sunday.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 60,
+  "id": "060_L32",
+  "t": 103.17,
+  "dur": 1.4,
+  "line": "But tonight, for the first",
+  "look": "DAY_SUN",
+  "set": "lindenCourt",
+  "camera": "wide, push-in 30 %"
+ },
+ {
+  "n": 61,
+  "id": "061_L32",
+  "t": 104.57,
+  "dur": 1.67,
+  "line": "time in my life, Mom's",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 24 %"
+ },
+ {
+  "n": 62,
+  "id": "062_L32",
+  "t": 106.23,
+  "dur": 2.2,
+  "line": "number dropped to zero.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 30 %"
+ }
+]

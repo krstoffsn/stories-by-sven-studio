@@ -1,0 +1,822 @@
+[
+ {
+  "n": 1,
+  "id": "001_L1",
+  "t": 0,
+  "dur": 2.5,
+  "line": "In this town, your fears follow you.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 31 %, pan/whip"
+ },
+ {
+  "n": 2,
+  "id": "002_L1",
+  "t": 2.5,
+  "dur": 1.47,
+  "line": "Mine are the smallest.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 3,
+  "id": "003_L1",
+  "t": 3.97,
+  "dur": 2,
+  "line": "His is taller than the lighthouse.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, pan/whip"
+ },
+ {
+  "n": 4,
+  "id": "004_L2",
+  "t": 5.97,
+  "dur": 1.9,
+  "line": "You see, every fear you have walks",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 5,
+  "id": "005_L2",
+  "t": 7.87,
+  "dur": 1.8,
+  "line": "behind you as a little creature.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 20 %, pan/whip"
+ },
+ {
+  "n": 6,
+  "id": "006_L3",
+  "t": 9.67,
+  "dur": 2.17,
+  "line": "If you're scared of spiders, a fuzzy thing with too",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 7,
+  "id": "007_L3",
+  "t": 11.83,
+  "dur": 1.67,
+  "line": "many legs scuttles after you.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 24 %"
+ },
+ {
+  "n": 8,
+  "id": "008_L4",
+  "t": 13.5,
+  "dur": 2.87,
+  "line": "Our principal, Mr. Dunn, is scared of geese.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 9,
+  "id": "009_L4",
+  "t": 16.37,
+  "dur": 1.87,
+  "line": "His fear honks during assemblies.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 10,
+  "id": "010_L5",
+  "t": 18.23,
+  "dur": 1.5,
+  "line": "And there's only one rule.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 11,
+  "id": "011_L5",
+  "t": 19.73,
+  "dur": 1.3,
+  "line": "Never feed your fear.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 12,
+  "id": "012_L6",
+  "t": 21.03,
+  "dur": 1.73,
+  "line": "So everybody hides them, under coats",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 13,
+  "id": "013_L6",
+  "t": 22.77,
+  "dur": 1.37,
+  "line": "and in lunchboxes.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 14,
+  "id": "014_L7",
+  "t": 24.13,
+  "dur": 0.87,
+  "line": "But here's the weird part.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, whip-in, push-in 41 %"
+ },
+ {
+  "n": 15,
+  "id": "015_L8",
+  "t": 25,
+  "dur": 3.23,
+  "line": "Grown-ups' fears are tiny, like keychains. Mom",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 16,
+  "id": "016_L8",
+  "t": 28.23,
+  "dur": 2.03,
+  "line": "says that's what coffee with friends is for.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 17,
+  "id": "017_L9",
+  "t": 30.27,
+  "dur": 3.6,
+  "line": "And Brax Holt, the toughest kid in school, has zero.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 18,
+  "id": "018_L9",
+  "t": 33.87,
+  "dur": 1.1,
+  "line": "He calls that aura.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 19,
+  "id": "019_L10",
+  "t": 34.97,
+  "dur": 2.3,
+  "line": "His backpack is always zipped, and always heavy.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 22 %, pan/whip"
+ },
+ {
+  "n": 20,
+  "id": "020_L10",
+  "t": 37.27,
+  "dur": 2,
+  "line": "And sometimes, it kicks.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 21,
+  "id": "021_L11",
+  "t": 39.27,
+  "dur": 1.57,
+  "line": "I'm Sam. I'm eleven,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 22,
+  "id": "022_L11",
+  "t": 40.83,
+  "dur": 1.87,
+  "line": "and I have thirty-one fears.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, pull-back x1.4"
+ },
+ {
+  "n": 23,
+  "id": "023_L12",
+  "t": 42.7,
+  "dur": 0.77,
+  "line": "Bees.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 24,
+  "id": "024_L12",
+  "t": 43.47,
+  "dur": 0.87,
+  "line": "Sneezes.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 25,
+  "id": "025_L12",
+  "t": 44.33,
+  "dur": 0.87,
+  "line": "The school bell.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 26,
+  "id": "026_L12",
+  "t": 45.2,
+  "dur": 1.7,
+  "line": "Ketchup bottles that make that noise.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 27,
+  "id": "027_L13",
+  "t": 46.9,
+  "dur": 2.17,
+  "line": "They follow me in a line, like ducklings.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 28,
+  "id": "028_L14",
+  "t": 49.07,
+  "dur": 2.4,
+  "line": "I can't hide them, because I tell everyone.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 29,
+  "id": "029_L14",
+  "t": 51.47,
+  "dur": 1.37,
+  "line": "\"I'm scared of that.\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 30,
+  "id": "030_L15",
+  "t": 52.83,
+  "dur": 3.5,
+  "line": "They're the smallest fears in town, like jellybeans with legs.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 31,
+  "id": "031_L16",
+  "t": 56.33,
+  "dur": 1.3,
+  "line": "Brax says I'm too small",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 32,
+  "id": "032_L16",
+  "t": 57.63,
+  "dur": 0.8,
+  "line": "to be scared properly,",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 33,
+  "id": "033_L16",
+  "t": 58.43,
+  "dur": 1.23,
+  "line": "so he calls me Duck.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 37 %"
+ },
+ {
+  "n": 34,
+  "id": "034_L16",
+  "t": 59.67,
+  "dur": 1.33,
+  "line": "Now everyone calls me Duck.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 35,
+  "id": "035_L17",
+  "t": 61,
+  "dur": 1.4,
+  "line": "Mom always says one thing.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 36,
+  "id": "036_L17",
+  "t": 62.4,
+  "dur": 2.27,
+  "line": "\"Say it small, before it gets big.\"",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 39 %"
+ },
+ {
+  "n": 37,
+  "id": "037_L18",
+  "t": 64.67,
+  "dur": 1.57,
+  "line": "I thought she meant whisper.",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 38,
+  "id": "038_L19",
+  "t": 66.23,
+  "dur": 1.57,
+  "line": "Then came the Lantern Festival.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 39,
+  "id": "039_L20",
+  "t": 67.8,
+  "dur": 2.77,
+  "line": "The whole town was on the pier, holding paper lanterns.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 40,
+  "id": "040_L21",
+  "t": 70.57,
+  "dur": 1.07,
+  "line": "Brax bumped me into the",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 41,
+  "id": "041_L21",
+  "t": 71.63,
+  "dur": 1.13,
+  "line": "railing. Hard.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 42,
+  "id": "042_L22",
+  "t": 72.77,
+  "dur": 1.57,
+  "line": "And his backpack ripped open.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 43,
+  "id": "043_L23",
+  "t": 74.33,
+  "dur": 2.1,
+  "line": "Something climbed out. Then it kept climbing.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 44,
+  "id": "044_L24",
+  "t": 76.43,
+  "dur": 3.07,
+  "line": "It was grey and huge, taller than the lighthouse, and it",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, pan/whip"
+ },
+ {
+  "n": 45,
+  "id": "045_L24",
+  "t": 79.5,
+  "dur": 1.83,
+  "line": "had no face at all.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 46,
+  "id": "046_L25",
+  "t": 81.33,
+  "dur": 2.63,
+  "line": "Coach Reyes threw a fishing net over it. It grew.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 47,
+  "id": "047_L26",
+  "t": 83.97,
+  "dur": 2.2,
+  "line": "The fire chief sprayed it with the hose. It grew.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 48,
+  "id": "048_L27",
+  "t": 86.17,
+  "dur": 2.23,
+  "line": "Everyone threw their lanterns at it. It grew so",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 49,
+  "id": "049_L27",
+  "t": 88.4,
+  "dur": 2,
+  "line": "big the pier started cracking.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 50,
+  "id": "050_L28",
+  "t": 90.4,
+  "dur": 0.73,
+  "line": "Crack!",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 51,
+  "id": "051_L29",
+  "t": 91.13,
+  "dur": 2.47,
+  "line": "Every time somebody fought it, it got bigger.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, push-in 12 %"
+ },
+ {
+  "n": 52,
+  "id": "052_L30",
+  "t": 93.6,
+  "dur": 1.57,
+  "line": "Then I glanced at my ducklings.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 53,
+  "id": "053_L30",
+  "t": 95.17,
+  "dur": 1.77,
+  "line": "Tiny, like always.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 54,
+  "id": "054_L31",
+  "t": 96.93,
+  "dur": 2.63,
+  "line": "And I remembered every fear I've ever blurted out.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 42 %"
+ },
+ {
+  "n": 55,
+  "id": "055_L32",
+  "t": 99.57,
+  "dur": 1.3,
+  "line": "That's when I understood.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 56,
+  "id": "056_L33",
+  "t": 100.87,
+  "dur": 1.37,
+  "line": "You don't feed a fear by fighting",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, push-in 12 %"
+ },
+ {
+  "n": 57,
+  "id": "057_L33",
+  "t": 102.23,
+  "dur": 1.8,
+  "line": "it. You feed it by hiding it.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 23 %"
+ },
+ {
+  "n": 58,
+  "id": "058_L34",
+  "t": 104.03,
+  "dur": 2.13,
+  "line": "Say it small, before it gets big.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 59,
+  "id": "059_L35",
+  "t": 106.17,
+  "dur": 2.9,
+  "line": "I found Brax under the pier, hugging his knees.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 60,
+  "id": "060_L36",
+  "t": 109.07,
+  "dur": 2.17,
+  "line": "\"What are you scared of?\" I asked.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 61,
+  "id": "061_L37",
+  "t": 111.23,
+  "dur": 2,
+  "line": "He shook his head. \"Nothing.\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 62,
+  "id": "062_L38",
+  "t": 113.23,
+  "dur": 1.9,
+  "line": "Above us, the pier groaned.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, shake"
+ },
+ {
+  "n": 63,
+  "id": "063_L38",
+  "t": 115.13,
+  "dur": 1.13,
+  "line": "It grew again.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, pan/whip"
+ },
+ {
+  "n": 64,
+  "id": "064_L39",
+  "t": 116.27,
+  "dur": 2.83,
+  "line": "\"Say it,\" I said. \"Small.\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 31 %"
+ },
+ {
+  "n": 65,
+  "id": "065_L40",
+  "t": 119.1,
+  "dur": 1.37,
+  "line": "He closed his eyes.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 66,
+  "id": "066_L41",
+  "t": 120.47,
+  "dur": 4.03,
+  "line": "\"My dad left,\" he whispered. \"I'm scared everyone leaves.\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 67,
+  "id": "067_L42",
+  "t": 124.5,
+  "dur": 1.33,
+  "line": "The giant stopped.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, push-in 8 %"
+ },
+ {
+  "n": 68,
+  "id": "068_L43",
+  "t": 125.83,
+  "dur": 1.03,
+  "line": "Then it shrank.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, push-in 7 %, pan/whip"
+ },
+ {
+  "n": 69,
+  "id": "069_L43",
+  "t": 126.87,
+  "dur": 0.73,
+  "line": "Smaller.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "very wide, push-in 15 %"
+ },
+ {
+  "n": 70,
+  "id": "070_L43",
+  "t": 127.6,
+  "dur": 0.97,
+  "line": "Smaller.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 71,
+  "id": "071_L43",
+  "t": 128.57,
+  "dur": 0.87,
+  "line": "Smaller.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 72,
+  "id": "072_L44",
+  "t": 129.43,
+  "dur": 2.17,
+  "line": "Until a grey jellybean sat on his shoe.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 73,
+  "id": "073_L45",
+  "t": 131.6,
+  "dur": 0.53,
+  "line": "The whole town",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 74,
+  "id": "074_L45",
+  "t": 132.13,
+  "dur": 2.5,
+  "line": "stood on the broken pier, staring.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 75,
+  "id": "075_L46",
+  "t": 134.63,
+  "dur": 3.3,
+  "line": "Then Coach Reyes said, \"I'm scared of the ocean.\"",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 76,
+  "id": "076_L47",
+  "t": 137.93,
+  "dur": 1.53,
+  "line": "And his fear shrank too.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, push-in 24 %"
+ },
+ {
+  "n": 77,
+  "id": "077_L48",
+  "t": 139.47,
+  "dur": 1.33,
+  "line": "Now the whole town says them out",
+  "look": "DAY_SUN",
+  "set": "modernHome",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 78,
+  "id": "078_L48",
+  "t": 140.8,
+  "dur": 2.73,
+  "line": "loud, at breakfast, like the weather.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 79,
+  "id": "079_L49",
+  "t": 143.53,
+  "dur": 1.9,
+  "line": "Brax walks at the back of my line.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 80,
+  "id": "080_L49",
+  "t": 145.43,
+  "dur": 1.53,
+  "line": "He says he's guarding the ducklings.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 81,
+  "id": "081_L50",
+  "t": 146.97,
+  "dur": 1.67,
+  "line": "Nobody calls me Duck anymore.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 82,
+  "id": "082_L51",
+  "t": 148.63,
+  "dur": 2.4,
+  "line": "They call me Mother Duck.",
+  "look": "DAY_SUN",
+  "set": "suburb",
+  "camera": "close-up, pull-back x1.8"
+ }
+]

@@ -1,0 +1,23 @@
+# dependencies / environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+# renders and media (large, and some include third-party or licensed audio)
+out/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.webm
+music/
+# local machine and secrets
+.DS_Store
+.claude/settings.local.json
+.env*
+*.pem
+cookies*.txt

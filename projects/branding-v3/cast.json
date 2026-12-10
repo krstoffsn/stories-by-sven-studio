@@ -1,0 +1,47 @@
+{
+ "mascot": {
+  "skin": "#f4cfae",
+  "hair": {
+   "style": "messyWave",
+   "color": "#c9b2ff",
+   "accent": "#ff5ad8"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#2fd0ff",
+    "trim": "#ffffff"
+   },
+   "legs": {
+    "color": "#2a1f5a",
+    "style": "joggers",
+    "shoes": "#ffffff",
+    "shoeStyle": "sneaker",
+    "accent": "#ff5ad8"
+   }
+  },
+  "extras": [
+   {
+    "kind": "hood",
+    "color": "#2fd0ff"
+   },
+   {
+    "kind": "crossbag",
+    "color": "#ff5ad8",
+    "color2": "#ffffff"
+   }
+  ],
+  "features": [
+   "rosy",
+   "freckles"
+  ],
+  "featureColor": "#d89068",
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#ff5ad8",
+   "browColor": "#7a5ac8",
+   "browStyle": "thick"
+  },
+  "scale": 0.84
+ }
+}

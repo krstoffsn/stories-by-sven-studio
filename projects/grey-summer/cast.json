@@ -1,0 +1,400 @@
+{
+ "jasper": {
+  "skin": "#f3d3b4",
+  "hair": {
+   "style": "crop",
+   "color": "#8a5634"
+  },
+  "scale": 0.82,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#4a7a5a",
+   "browColor": "#7a4a2c",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#36b3a2"
+   },
+   "legs": {
+    "color": "#5470b0"
+   }
+  },
+  "features": [
+   "freckles"
+  ],
+  "featureColor": "#c99470",
+  "model": "models/characters/jasper.glb"
+ },
+ "vance": {
+  "skin": "#f5d2b0",
+  "hair": {
+   "style": "crop",
+   "color": "#c99a48"
+  },
+  "scale": 0.9,
+  "face": {
+   "eyeStyle": "small",
+   "eyeColor": "#5a6a8a",
+   "browColor": "#9a7034",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#7b4fc9"
+   },
+   "legs": {
+    "color": "#2f3e6e"
+   }
+  },
+  "model": "models/characters/vance.glb"
+ },
+ "pia": {
+  "skin": "#f7dcc4",
+  "hair": {
+   "style": "crop",
+   "color": "#4a2e22"
+  },
+  "scale": 0.8,
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#6a4a2a",
+   "browColor": "#4a2e22",
+   "browStyle": "arched"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f39a3d"
+   },
+   "legs": {
+    "color": "#4b6fb0"
+   }
+  },
+  "model": "models/characters/pia.glb",
+  "features": [
+   "lashes",
+   "rosy"
+  ]
+ },
+ "mom": {
+  "skin": "#f3d3b4",
+  "hair": {
+   "style": "crop",
+   "color": "#8a5634"
+  },
+  "scale": 1.0,
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#4a7a5a",
+   "browColor": "#7a4a2c",
+   "browStyle": "arched"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#e0708a"
+   },
+   "legs": {
+    "color": "#46629e"
+   }
+  },
+  "model": "models/characters/mom.glb",
+  "features": [
+   "lashes"
+  ]
+ },
+ "momReveal": {
+  "skin": "#f3d3b4",
+  "hair": {
+   "style": "crop",
+   "color": "#8a5634"
+  },
+  "scale": 1.0,
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#4a7a5a",
+   "browColor": "#7a4a2c",
+   "browStyle": "arched"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#e0708a"
+   },
+   "legs": {
+    "color": "#46629e"
+   }
+  },
+  "model": "models/characters/mom_reveal.glb",
+  "features": [
+   "lashes"
+  ]
+ },
+ "jasperGrey": {
+  "skin": "#a6a8b1",
+  "hair": {
+   "style": "crop",
+   "color": "#6c6d72"
+  },
+  "scale": 0.82,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#73747a",
+   "browColor": "#66676c",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#878990"
+   },
+   "legs": {
+    "color": "#74757b"
+   }
+  },
+  "features": [
+   "freckles"
+  ],
+  "featureColor": "#8a8b92",
+  "model": "models/characters/jasper_grey.glb"
+ },
+ "vanceGrey": {
+  "skin": "#a6a8b0",
+  "hair": {
+   "style": "crop",
+   "color": "#8b8c93"
+  },
+  "scale": 0.9,
+  "face": {
+   "eyeStyle": "small",
+   "eyeColor": "#717278",
+   "browColor": "#76787e",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#6d6e74"
+   },
+   "legs": {
+    "color": "#5c5d62"
+   }
+  },
+  "model": "models/characters/vance_grey.glb"
+ },
+ "miraGrey": {
+  "skin": "#a8aab3",
+  "hair": {
+   "style": "crop",
+   "color": "#5d5e62"
+  },
+  "scale": 0.8,
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#64656a",
+   "browColor": "#57585d",
+   "browStyle": "arched"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#9fa0a9"
+   },
+   "legs": {
+    "color": "#696a6f"
+   }
+  },
+  "model": "models/characters/mira_grey.glb"
+ },
+ "theoGrey": {
+  "skin": "#a5a6af",
+  "hair": {
+   "style": "crop",
+   "color": "#6c6d73"
+  },
+  "scale": 0.82,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#6f7076",
+   "browColor": "#5f6065",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#7a7b81"
+   },
+   "legs": {
+    "color": "#808288"
+   }
+  },
+  "model": "models/characters/theo_grey.glb"
+ },
+ "adaGrey": {
+  "skin": "#abacb5",
+  "hair": {
+   "style": "crop",
+   "color": "#999aa2"
+  },
+  "scale": 0.78,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#7b7c82",
+   "browColor": "#82848b",
+   "browStyle": "thin"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#8e9097"
+   },
+   "legs": {
+    "color": "#7e7f86"
+   }
+  },
+  "model": "models/characters/ada_grey.glb"
+ },
+ "samGrey": {
+  "skin": "#a2a4ac",
+  "hair": {
+   "style": "crop",
+   "color": "#6b6c71"
+  },
+  "scale": 1.0,
+  "face": {
+   "eyeStyle": "small",
+   "eyeColor": "#68696f",
+   "browColor": "#636469",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#94969d"
+   },
+   "legs": {
+    "color": "#64656a"
+   }
+  },
+  "model": "models/characters/sam_grey.glb"
+ },
+ "kid1Grey": {
+  "skin": "#a5a7af",
+  "hair": {
+   "style": "crop",
+   "color": "#535459"
+  },
+  "scale": 0.8,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#707177",
+   "browColor": "#535459"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#9a9ca4"
+   },
+   "legs": {
+    "color": "#7a7c84"
+   }
+  },
+  "model": "models/characters/kid1_grey.glb"
+ },
+ "kid2Grey": {
+  "skin": "#a9aab3",
+  "hair": {
+   "style": "crop",
+   "color": "#7c7e84"
+  },
+  "scale": 0.8,
+  "face": {
+   "eyeStyle": "almond",
+   "eyeColor": "#707177",
+   "browColor": "#7c7e84"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#9a9ca4"
+   },
+   "legs": {
+    "color": "#7a7c84"
+   }
+  },
+  "model": "models/characters/kid2_grey.glb"
+ },
+ "kid3Grey": {
+  "skin": "#a3a4ad",
+  "hair": {
+   "style": "crop",
+   "color": "#505155"
+  },
+  "scale": 0.8,
+  "face": {
+   "eyeStyle": "small",
+   "eyeColor": "#707177",
+   "browColor": "#505155"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#9a9ca4"
+   },
+   "legs": {
+    "color": "#7a7c84"
+   }
+  },
+  "model": "models/characters/kid3_grey.glb"
+ },
+ "kid4Grey": {
+  "skin": "#abadb6",
+  "hair": {
+   "style": "crop",
+   "color": "#95969e"
+  },
+  "scale": 0.8,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#707177",
+   "browColor": "#95969e"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#9a9ca4"
+   },
+   "legs": {
+    "color": "#7a7c84"
+   }
+  },
+  "model": "models/characters/kid4_grey.glb"
+ },
+ "theo": {
+  "skin": "#f1cfae",
+  "hair": {
+   "style": "crop",
+   "color": "#a0522d"
+  },
+  "scale": 0.82,
+  "face": {
+   "eyeStyle": "round",
+   "eyeColor": "#4a6a8a",
+   "browColor": "#7a3a1a",
+   "browStyle": "thick"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#e0643c"
+   },
+   "legs": {
+    "color": "#7f8aa0"
+   }
+  },
+  "model": "models/characters/theo.glb"
+ }
+}

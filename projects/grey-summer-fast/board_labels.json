@@ -1,0 +1,582 @@
+[
+ {
+  "n": 1,
+  "id": "001_L1",
+  "t": 0,
+  "dur": 2.63,
+  "line": "In this town, if you lose a game, you turn grey.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 2,
+  "id": "002_L2",
+  "t": 2.63,
+  "dur": 1.67,
+  "line": "Still grey on the last day of school?",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 3,
+  "id": "003_L2",
+  "t": 4.3,
+  "dur": 1.47,
+  "line": "You stay grey all summer.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 4,
+  "id": "004_L3",
+  "t": 5.77,
+  "dur": 1.4,
+  "line": "The last day was Friday.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 5,
+  "id": "005_L3",
+  "t": 7.17,
+  "dur": 0.77,
+  "line": "On Tuesday, Vance",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 6,
+  "id": "006_L3",
+  "t": 7.93,
+  "dur": 1,
+  "line": "tripped me in a race.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 7,
+  "id": "007_L4",
+  "t": 8.93,
+  "dur": 0.67,
+  "line": "I hit the sidewalk,",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "008_L4",
+  "t": 9.6,
+  "dur": 2.87,
+  "line": "and the colour drained right out of me, starting with my shoes.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium"
+ },
+ {
+  "n": 9,
+  "id": "009_L5",
+  "t": 12.47,
+  "dur": 0.73,
+  "line": "He cheated.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 10,
+  "id": "010_L5",
+  "t": 13.2,
+  "dur": 1.03,
+  "line": "Everybody saw it.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 11,
+  "id": "011_L5",
+  "t": 14.23,
+  "dur": 1.17,
+  "line": "His win didn't count.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 12,
+  "id": "012_L5",
+  "t": 15.4,
+  "dur": 1.7,
+  "line": "My loss counted just fine.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 13,
+  "id": "013_L6",
+  "t": 17.1,
+  "dur": 1.57,
+  "line": "Being grey is awful.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 14,
+  "id": "014_L6",
+  "t": 18.67,
+  "dur": 1.67,
+  "line": "Dogs stop wagging at you.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 15,
+  "id": "015_L6",
+  "t": 20.33,
+  "dur": 1.67,
+  "line": "Your own mom walks right past you.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 16,
+  "id": "016_L7",
+  "t": 22,
+  "dur": 2.37,
+  "line": "Only two people in this town have never been grey.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 17,
+  "id": "017_L7",
+  "t": 24.37,
+  "dur": 0.57,
+  "line": "Vance, who has",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 18,
+  "id": "018_L7",
+  "t": 24.93,
+  "dur": 1.07,
+  "line": "never lost a game.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 19,
+  "id": "019_L7",
+  "t": 26,
+  "dur": 1.13,
+  "line": "And my mom,",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 29 %"
+ },
+ {
+  "n": 20,
+  "id": "020_L7",
+  "t": 27.13,
+  "dur": 1.97,
+  "line": "who never lets anyone else shuffle.",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 21,
+  "id": "021_L8",
+  "t": 29.1,
+  "dur": 2.03,
+  "line": "Vance calls me Grey Jay now.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 22,
+  "id": "022_L8",
+  "t": 31.13,
+  "dur": 1.97,
+  "line": "Every grey kid has to carry his backpack.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 23,
+  "id": "023_L8",
+  "t": 33.1,
+  "dur": 3.07,
+  "line": "By Thursday, nine of us were carrying one backpack.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "wide, push-in 15 %, pan/whip"
+ },
+ {
+  "n": 24,
+  "id": "024_L9",
+  "t": 36.17,
+  "dur": 2.1,
+  "line": "Pia is the last colourful kid in class.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 25,
+  "id": "025_L9",
+  "t": 38.27,
+  "dur": 1.83,
+  "line": "Vance hates her more than anyone.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 26,
+  "id": "026_L9",
+  "t": 40.1,
+  "dur": 1.03,
+  "line": "Nobody knows why.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 27,
+  "id": "027_L10",
+  "t": 41.13,
+  "dur": 1.1,
+  "line": "Weird thing, though.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 28,
+  "id": "028_L10",
+  "t": 42.23,
+  "dur": 2.03,
+  "line": "Vance never comes to school when it rains.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 29,
+  "id": "029_L10",
+  "t": 44.27,
+  "dur": 0.53,
+  "line": "And the art room",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 30,
+  "id": "030_L10",
+  "t": 44.8,
+  "dur": 1.47,
+  "line": "keeps running out of peach paint.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 31,
+  "id": "031_L11",
+  "t": 46.27,
+  "dur": 1.93,
+  "line": "Friday. The last game of the year.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "wide, push-in 5 %"
+ },
+ {
+  "n": 32,
+  "id": "032_L11",
+  "t": 48.2,
+  "dur": 2.13,
+  "line": "A staring contest, in front of the whole park.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 33,
+  "id": "033_L12",
+  "t": 50.33,
+  "dur": 1.23,
+  "line": "I signed up against Vance.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 34,
+  "id": "034_L12",
+  "t": 51.57,
+  "dur": 1.87,
+  "line": "Pia said I was crazy.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 35,
+  "id": "035_L13",
+  "t": 53.43,
+  "dur": 0.77,
+  "line": "Nobody has ever",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 36,
+  "id": "036_L13",
+  "t": 54.2,
+  "dur": 1.33,
+  "line": "seen Vance blink.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 40 %"
+ },
+ {
+  "n": 37,
+  "id": "037_L14",
+  "t": 55.53,
+  "dur": 1.8,
+  "line": "Ten seconds. Thirty.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 38,
+  "id": "038_L14",
+  "t": 57.33,
+  "dur": 0.93,
+  "line": "My eyes were burning.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 40 %"
+ },
+ {
+  "n": 39,
+  "id": "039_L14",
+  "t": 58.27,
+  "dur": 2.37,
+  "line": "A grey tear ran down my cheek.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 40,
+  "id": "040_L15",
+  "t": 60.63,
+  "dur": 2.7,
+  "line": "He leaned in and whispered, \"Enjoy your grey summer.\"",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 41,
+  "id": "041_L16",
+  "t": 63.33,
+  "dur": 0.97,
+  "line": "Then, thunder.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "wide, push-in 15 %, shake"
+ },
+ {
+  "n": 42,
+  "id": "042_L16",
+  "t": 64.3,
+  "dur": 1.57,
+  "line": "One fat raindrop hit his forehead.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 43,
+  "id": "043_L16",
+  "t": 65.87,
+  "dur": 3.1,
+  "line": "And his face started to run. Peach paint dripped off his chin.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 44,
+  "id": "044_L17",
+  "t": 68.97,
+  "dur": 1.5,
+  "line": "Underneath, he was grey.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 45,
+  "id": "045_L17",
+  "t": 70.47,
+  "dur": 1.23,
+  "line": "Greyer than any of us.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 46,
+  "id": "046_L18",
+  "t": 71.7,
+  "dur": 1.93,
+  "line": "Pia gasped. \"Second grade.\"",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 47,
+  "id": "047_L18",
+  "t": 73.63,
+  "dur": 1,
+  "line": "The spelling bee.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 48,
+  "id": "048_L18",
+  "t": 74.63,
+  "dur": 1.6,
+  "line": "Vance lost the final to her.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 49,
+  "id": "049_L18",
+  "t": 76.23,
+  "dur": 1.63,
+  "line": "He has cheated at every game since,",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 50,
+  "id": "050_L18",
+  "t": 77.87,
+  "dur": 2.07,
+  "line": "and not one of those wins ever counted.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 26 %"
+ },
+ {
+  "n": 51,
+  "id": "051_L19",
+  "t": 79.93,
+  "dur": 3,
+  "line": "He was so busy wiping his face, he blinked.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 26 %"
+ },
+ {
+  "n": 52,
+  "id": "052_L20",
+  "t": 82.93,
+  "dur": 1.03,
+  "line": "I didn't.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 53,
+  "id": "053_L21",
+  "t": 83.97,
+  "dur": 2.13,
+  "line": "The colour came back in a rush, socks first.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "close-up"
+ },
+ {
+  "n": 54,
+  "id": "054_L21",
+  "t": 86.1,
+  "dur": 2.47,
+  "line": "All nine of us dropped his backpack at once.",
+  "look": "DAY_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 55,
+  "id": "055_L22",
+  "t": 88.57,
+  "dur": 2.47,
+  "line": "Now, when it rains, I watch who runs inside.",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ },
+ {
+  "n": 56,
+  "id": "056_L23",
+  "t": 91.03,
+  "dur": 1.5,
+  "line": "Last night, it poured.",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 57,
+  "id": "057_L23",
+  "t": 92.53,
+  "dur": 1.03,
+  "line": "Mom ran.",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 58,
+  "id": "058_L24",
+  "t": 93.57,
+  "dur": 3.47,
+  "line": "And behind her ear, there was a little patch of grey.",
+  "look": "NIGHT_CINE",
+  "set": "model",
+  "camera": "close-up, push-in 25 %"
+ }
+]

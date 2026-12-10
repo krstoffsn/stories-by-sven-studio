@@ -1,0 +1,1 @@
+[{"name": "music_bed", "query": "calm piano", "kind": "loop", "min": 90, "max": 420, "avoid": ["voice", "vocal", "speech", "drum", "beat"]}]

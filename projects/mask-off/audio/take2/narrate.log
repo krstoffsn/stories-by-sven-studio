@@ -1,0 +1,80 @@
+[1/17] That's Dex.
+[2026-12-09 17:55:20.731] [ctranslate2] [thread 847871] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+    seed 4242: heard 'right' first, wanted 'thats'
+    seed 4243: heard 'alright' first, wanted 'thats'
+[1/17] And nobody in this town has ever seen his face.
+[2/17] He has worn the same blue mask since kindergarten.
+[2/17] I sit behind him in math.
+[2/17] I have never even seen his ears.
+[3/17] Every year, his school photo comes back blurry.
+[3/17] Just his.
+    seed 4242: heard 'right' first, wanted 'just'
+    seed 4243: heard 'i' first, wanted 'just'
+    seed 4244: heard 'that' first, wanted 'just'
+    seed 4245: heard 'right' first, wanted 'just'
+    seed 4246: heard 'right' first, wanted 'just'
+[4/17] Then the Debate Guy came to town.
+[4/17] A folding table.
+[4/17] Two microphones.
+    seed 4242: heard 'night' first, wanted 'two'
+    seed 4243: heard 'night' first, wanted 'two'
+[4/17] A sign that says, "Prove me wrong."
+    seed 4242: heard 'right' first, wanted 'a'
+    seed 4243: heard 'right' first, wanted 'a'
+[5/17] He made the mayor cry.
+[5/17] Twice.
+    seed 4242: heard 'night' first, wanted 'twice'
+    seed 4243: heard 'night' first, wanted 'twice'
+    seed 4244: heard 'and' first, wanted 'twice'
+    seed 4245: heard 'night' first, wanted 'twice'
+    seed 4246: heard 'night' first, wanted 'twice'
+[6/17] Then Dex sat down.
+    seed 4242: heard 'uh' first, wanted 'then'
+    seed 4243: heard 'right' first, wanted 'then'
+[7/17] He's not lying.
+[7/17] Dodgeball to the face?
+    seed 4242: heard 'alright' first, wanted 'dodgeball'
+    seed 4243: heard 'hey' first, wanted 'dodgeball'
+[7/17] He doesn't even blink.
+[8/17] The Debate Guy laughed and said, "Do it."
+[9/17] Dex sighed.
+    seed 4242: heard 'night' first, wanted 'dex'
+    seed 4243: heard 'dexside' first, wanted 'dex'
+    seed 4244: heard 'next' first, wanted 'dex'
+    seed 4245: heard 'night' first, wanted 'dex'
+    seed 4246: heard 'right' first, wanted 'dex'
+[9/17] And pulled the mask down.
+[9/17] One inch.
+    seed 4242: heard 'alright' first, wanted 'one'
+    seed 4243: heard 'hi' first, wanted 'one'
+[10/17] The Debate Guy's sunglasses cracked.
+    seed 4242: heard 'if' first, wanted 'the'
+[11/17] His microphone screamed and died.
+    seed 4242: heard 'like' first, wanted 'his'
+[12/17] Every phone filming went black at once.
+[13/17] Two inches, and the Debate Guy was on the ground, whispering, "He's so handsome."
+[14/17] Dex pulled the mask back up and walked home.
+[14/17] Huss.
+    seed 4242: heard 'night' first, wanted 'huss'
+[14/17] Huss.
+    seed 4242: heard 'night' first, wanted 'huss'
+[14/17] Huss.
+    seed 4242: heard 'night' first, wanted 'huss'
+[15/17] The Debate Guy left town that night.
+[15/17] His new sign says, "Prove me wrong.
+    seed 4242: heard 'like' first, wanted 'his'
+    seed 4243: heard 'right' first, wanted 'his'
+[15/17] Unless you're wearing a mask."
+[16/17] Now I get it.
+    seed 4242: heard 'like' first, wanted 'now'
+    seed 4243: heard 'right' first, wanted 'now'
+    seed 4244: heard 'no' first, wanted 'now'
+    seed 4245: heard 'like' first, wanted 'now'
+    seed 4246: heard 'alright' first, wanted 'now'
+[16/17] The mask was never there to protect Dex.
+[16/17] It's there to protect us.
+    seed 4242: heard 'right' first, wanted 'its'
+[17/17] Tomorrow is picture day.
+    seed 4242: heard 'night' first, wanted 'tomorrow'
+[17/17] And the new photographer just said, "No masks."
+wrote narration_raw.wav: 71.4 s, 37 sentences
